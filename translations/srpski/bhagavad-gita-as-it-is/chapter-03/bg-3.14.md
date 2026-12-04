@@ -1,0 +1,17 @@
+### Bg 3.14
+
+> अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः ।\
+> यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥१४॥
+
+> annād bhavanti bhūtāni\
+> parjanyād anna-sambhavaḥ\
+> yajñād bhavati parjanyo\
+> yajñaḥ karma-samudbhavaḥ
+
+*annāt*–od žitarica; *bhavanti*–rastu; *bhūtāni*–materijalna tela; *parjanyāt*–od kiša; *anna*–žitarice; *sambhavaḥ*–omogućene su; *yajñāt*–od obavljanja žrtve; *bhavati*–postaje moguća; *parjanyaḥ*–kiše; *yajñaḥ*–obavljanje yajñe; *karma*–propisane dužnosti; *samudbhavaḥ*–rođena iz.
+
+**Sva živa tela održavaju se žitaricama, koje nastaju od kiše. Kiše nastaju obavljanjem yajñe [žrtve], a yajña se rađa iz propisanih dužnosti.**
+
+Śrīla Baladeva Vidyābhūṣaṇa, veliki komentator *Bhagavad-gīte*, piše sledeće: *ye indrādy-aṅga-tayāvasthitaṁ yajñaṁ sarveśvaraṁ viṣṇum abhyarccya taccheṣam aśnanti tena taddeha-yāntrāṁ sampādayanti te santaḥ sarveśvarasya bhaktāḥ sarva-kilviṣair anādi-kāla-vivṛddhair ātmānubhava- pratibandhakair nikhilaiḥ pāpair vimucyante.* Vrhovni Gospod, koji je poznat kao *yajña-puruṣaḥ*, ili lični korisnik svih žrtava, gospodar je svih polubogova, koji Mu služe kao što različiti udovi tela služe celini. Polubogovi kao što su Indra, Candra, Varuṇa itd. postavljeni su službenici koji upravljaju materijalnim poslovima, a *Vede* propisuju žrtve radi zadovoljavanja tih polubogova, kako bi bili zadovoljni i pružili dovoljno vazduha, svetlosti i vode za proizvodnju žitarica. Kada se obožava Gospod Kṛṣṇa, automatski se obožavaju i polubogovi, koji su različiti udovi Gospoda; zato nema posebne potrebe da se obožavaju polubogovi. Iz tog razloga bhakte Gospoda, koji su u svesnosti Kṛṣṇe, nude hranu Kṛṣṇi i zatim jedu – a to je proces koji telo hrani duhovno. Takvim delovanjem ne samo da se uništavaju prošle grešne posledice u telu, već telo postaje otporno na svaku zagađenost materijalne prirode. Kada vlada zarazna bolest, antiseptička vakcina štiti osobu od napada takve epidemije. Isto tako, hrana ponuđena Gospodu Viṣṇuu, koju zatim uzimamo, čini nas dovoljno otpornim na materijalnu naklonost, a onaj ko je navikao na tu praksu naziva se bhaktom Gospoda. Prema tome, osoba u svesnosti Kṛṣṇe, koja jede samo hranu ponuđenu Kṛṣṇi, može da poništi sve posledice prošlih materijalnih zaraza, koje su prepreke napretku samospoznaje. S druge strane, onaj ko to ne čini nastavlja da uvećava obim grešnih dela, i to priprema sledeće telo da bude nalik svinjama i psima, kako bi trpeo posledice svih grehova. Materijalni svet je pun zagađenosti, a onaj ko je postao otporan prihvatanjem Gospodnjeg *prasādama* (hrane ponuđene Viṣṇuu) spasen je od napada, dok je onaj ko to ne čini izložen zagađenosti.
+
+Žitarice ili povrće su, u stvari, ono što se jede. Ljudsko biće jede različite vrste žitarica, povrća, voća itd., a životinje jedu otpatke žitarica i povrća, travu, biljke itd. Ljudska bića koja su navikla da jedu meso takođe moraju da zavise od rasta biljaka da bi mogla da jedu životinje. Dakle, na kraju krajeva, moramo da zavisimo od onoga što daje polje, a ne od proizvodnje velikih fabrika. Ono što polje daje zavisi od dovoljno kiše s neba, a kišama upravljaju polubogovi kao što su Indra, sunce, mesec itd., i svi su oni sluge Gospoda. Gospod može da bude zadovoljen žrtvama; zato će se onaj ko ne može da ih obavlja zateći u oskudici – takav je zakon prirode. *Yajña*, posebno *saṅkīrtana-yajña* propisana za ovo doba, mora se, otuda, obavljati da bi nas spasla bar od oskudice u hrani.

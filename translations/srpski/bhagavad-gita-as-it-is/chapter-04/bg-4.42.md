@@ -1,0 +1,17 @@
+### Bg 4.42
+
+> तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनात्मनः ।\
+> छित्त्वैनं संशयं योगमातिष्ठोत्तिष्ठ भारत ॥४२॥
+
+> tasmād ajñāna-sambhūtaṁ\
+> hṛt-sthaṁ jñānāsinātmanaḥ\
+> chittvainaṁ saṁśayaṁ yogam\
+> ātiṣṭhottiṣṭha bhārata
+
+*tasmāt*–stoga; *ajñāna-sambhūtam*–ishod neznanja; *hṛt-stham*–smeštenu u srcu; *jñāna*–znanja; *asinā*–oružjem; *ātmanaḥ*–jastva; *chittvā*–odsecajući; *enam*–ovu; *saṁśayam*–sumnju; *yogam*–u yogi; *ātiṣṭha*–budi utemeljen; *uttiṣṭha*–ustani da se boriš; *bhārata*–o potomče Bharate.
+
+**Zato sumnje koje su se iz neznanja pojavile u tvom srcu treba poseći oružjem znanja. Naoružan yogom, o Bhārato, ustani i bori se.**
+
+Sistem *yoge* o kome se poučava u ovom poglavlju naziva se *sanātana-yoga*, ili večne delatnosti koje obavlja živo biće. Ta *yoga* ima dve vrste žrtvenih radnji: jedna se naziva žrtvovanjem materijalnog imetka, a druga znanjem o jastvu, što je čista duhovna delatnost. Ako se žrtvovanje materijalnog imetka ne uskladi sa duhovnom spoznajom, takvo žrtvovanje postaje materijalno. Ali onaj ko takva žrtvovanja obavlja s duhovnim ciljem, ili u predanom služenju, prinosi savršenu žrtvu. Kada dođemo do duhovnih delatnosti, vidimo da se i one dele na dve vrste: naime, na razumevanje svog jastva (ili svog prirodnog položaja) i na istinu o Vrhovnoj Božanskoj Ličnosti. Onaj ko sledi stazu *Gīte* kakva jeste može vrlo lako da shvati te dve važne grane duhovnog znanja. Njemu nije teško da stekne savršeno znanje o jastvu kao deliću Gospoda. A takvo razumevanje koristi onome ko lako shvata transcendentalne delatnosti Gospoda. Na početku ovog poglavlja o transcendentalnim delatnostima Gospoda govorio je Sâm Vrhovni Gospod. Onaj ko ne razume uputstva *Gīte* nema vere i treba ga smatrati nekim ko zloupotrebljava delimičnu nezavisnost koju mu je dao Gospod. Uprkos takvim uputstvima, onaj ko ne razume pravu prirodu Gospoda kao večne, blažene, sveznajuće Božanske Ličnosti svakako je budala broj jedan. Neznanje se može ukloniti postepenim prihvatanjem načela svesnosti Kṛṣṇe. Svesnost Kṛṣṇe budi se raznim vrstama žrtvovanja polubogovima, žrtvovanjem Brahmanu, žrtvovanjem u celibatu, u porodičnom životu, u obuzdavanju čula, u praktikovanju mistične *yoge*, u pokori, u odricanju od materijalnog imetka, u proučavanju *Veda* i u učestvovanju u društvenoj ustanovi zvanoj *varṇāśrama-dharma*. Sve se to naziva žrtvovanjem i sve se zasniva na uređenom delovanju. Međutim, u svim tim delatnostima važan činilac je samospoznaja. Onaj ko teži *tom* cilju pravi je učenik *Bhagavad-gīte*, ali onaj ko sumnja u Kṛṣṇin autoritet pada nazad. Otuda se savetuje da se *Bhagavad-gītā*, ili bilo koji drugi spis, proučava uz verodostojnog duhovnog učitelja, sa služenjem i predavanjem. Verodostojan duhovni učitelj pripada učeničkom nasleđu od večnih vremena i nimalo ne odstupa od uputstava Vrhovnog Gospoda onako kako su pre više miliona godina preneta bogu Sunca, od koga su uputstva *Bhagavad-gīte* sišla u zemaljsko carstvo. Treba, dakle, slediti stazu *Bhagavad-gīte* onako kako je izložena u samoj *Gīti* i čuvati se sebičnih ljudi željnih ličnog uzdizanja, koji druge odvode sa pravog puta. Gospod je zasigurno vrhovna ličnost i Njegove delatnosti su transcendentalne. Onaj ko to shvata oslobođena je osoba od samog početka svog proučavanja *Gīte*.
+
+*Tako se završavaju Bhaktivedanta tumačenja četvrtog poglavlja* Śrīmad-Bhagavad-gīte *pod naslovom „Transcendentalno znanje”.*
