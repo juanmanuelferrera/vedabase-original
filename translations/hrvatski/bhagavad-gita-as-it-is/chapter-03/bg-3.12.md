@@ -1,0 +1,17 @@
+### Bg 3.12
+
+> इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः ।\
+> तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥१२॥
+
+> iṣṭān bhogān hi vo devā\
+> dāsyante yajña-bhāvitāḥ\
+> tair dattān apradāyaibhyo\
+> yo bhuṅkte stena eva saḥ
+
+*iṣṭān*–željene; *bhogān*–potrepštine života; *hi*–zasigurno; *vaḥ*–vama; *devāḥ*–polubogovi; *dāsyante*–dodjeljuju; *yajña-bhāvitāḥ*–zadovoljeni obavljanjem žrtava; *taiḥ*–od njih; *dattān*–darovane stvari; *apradāya*–ne prinoseći; *ebhyaḥ*–polubogovima; *yaḥ*–onaj tko; *bhuṅkte*–uživa; *stenaḥ*–lopov; *eva*–zasigurno; *saḥ*–on je.
+
+**Polubogovi, zaduženi za različite potrepštine života, zadovoljeni obavljanjem yajñe [žrtve], opskrbljuju čovjeka svime potrebnim. No onaj tko uživa u tim darovima, a ne prinosi ih zauzvrat polubogovima, zasigurno je lopov.**
+
+Polubogovi su ovlašteni opskrbni predstavnici u ime Svevišnje Božanske Osobe, Viṣṇua. Stoga ih se mora zadovoljavati obavljanjem propisanih *yajña*. U *Vedama* su propisane različite vrste *yajña* za različite vrste polubogova, ali se sve naposljetku prinose Svevišnjoj Božanskoj Osobi. Za onoga tko ne može shvatiti što je Božanska Osoba preporučuje se žrtvovanje polubogovima. Prema različitim materijalnim kakvoćama dotičnih osoba, u *Vedama* se preporučuju različite vrste *yajña*. Štovanje različitih polubogova također se temelji na istom – naime, na različitim kakvoćama. Na primjer, mesožderima se preporučuje da obožavaju božicu Kālī, jezivi oblik materijalne prirode, a pred božicom se preporučuje žrtvovanje životinja. No za one koji su u guṇi dobrote preporučuje se transcendentalno obožavanje Viṣṇua. U konačnici su, međutim, sve *yajñe* namijenjene postupnom uzdizanju do transcendentalnog položaja. Za obične su ljude nužno barem pet *yajña*, poznatih kao *pañca-mahāyajña*.
+
+Treba, međutim, znati da sve životne potrepštine koje ljudsko društvo zahtijeva dobavljaju polubogovi, predstavnici Gospodina. Nitko ne može ništa proizvesti. Uzmimo, na primjer, svu hranu ljudskoga društva. Ta hrana obuhvaća žitarice, voće, povrće, mlijeko, šećer itd. za osobe u guṇi dobrote, a također i hranu za nevegetarijance, poput mesa itd., od čega ništa ljudi ne mogu proizvesti. Zatim, uzmimo toplinu, svjetlo, vodu, zrak itd., koji su također potrepštine života – ništa od toga ljudsko društvo ne može proizvesti. Bez Svevišnjeg Gospodina ne može biti obilne sunčeve svjetlosti, mjesečine, kiše, povjetarca itd., bez čega nitko ne može živjeti. Očito je da naš život ovisi o opskrbi od Gospodina. Čak i za svoja proizvodna poduzeća trebamo toliko sirovina, poput metala, sumpora, žive, mangana i mnogo drugih nužnih tvari – a sve ih dobavljaju predstavnici Gospodina, sa svrhom da ih pravilno koristimo kako bismo ostali zdravi i sposobni radi samospoznaje, koja vodi krajnjem cilju života, naime oslobođenju od materijalne borbe za opstanak. Taj se životni cilj postiže obavljanjem *yajña*. Ako zaboravimo svrhu ljudskog života i jednostavno uzimamo zalihe od predstavnika Gospodina radi zadovoljavanja osjetila te se sve više zapetljavamo u materijalno postojanje, što nije svrha stvaranja, zasigurno postajemo lopovi, i zato nas kažnjavaju zakoni materijalne prirode. Društvo lopova nikada ne može biti sretno jer nema cilja u životu. Grubi materijalisti lopovi nemaju krajnji životni cilj. Oni su usmjereni samo na zadovoljavanje osjetila; niti imaju znanje o tome kako se obavljaju *yajñe*. Gospodin Caitanya je, međutim, pokrenuo najlakše obavljanje *yajñe*, naime *saṅkīrtana-yajñu*, koju može obavljati svatko u svijetu tko prihvaća načela svjesnosti Kṛṣṇe.

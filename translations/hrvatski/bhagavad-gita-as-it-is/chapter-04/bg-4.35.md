@@ -1,0 +1,17 @@
+### Bg 4.35
+
+> यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव ।\
+> येन भूतान्यशेषेण द्रक्ष्यस्यात्मन्यथो मयि ॥३५॥
+
+> yaj jñātvā na punar moham\
+> evaṁ yāsyasi pāṇḍava\
+> yena bhūtāny aśeṣāṇi\
+> drakṣyasy ātmany atho mayi
+
+*yat*–koje; *jñātvā*–znajući; *na*–nikada; *punaḥ*–ponovno; *moham*–iluziju; *evam*–ovako; *yāsyasi*–otići ćeš; *pāṇḍava*–o sine Pāṇḍua; *yena*–kojim; *bhūtāni*–sva živa bića; *aśesāṇi*–potpuno; *drakṣyasi*–vidjet ćeš; *ātmani*–u Svevišnjoj Duši; *atho*–ili drugim riječima; *mayi*–u Meni.
+
+**A kad tako naučiš istinu, znat ćeš da su sva živa bića samo dio Mene—i da su u Meni, i da su Moja.**
+
+Rezultat primanja znanja od samospoznate duše, ili onoga tko stvari zna onakvima kakve jesu, jest spoznaja da su sva živa bića dijelovi i čestice Svevišnje Božanske Osobe, Gospodina Śrī Kṛṣṇe. Osjećaj odvojenog postojanja od Kṛṣṇe zove se *māyā* (*mā*—ne, *yā*—ovo). Neki misle da nemamo nikakve veze s Kṛṣṇom, da je Kṛṣṇa samo velika povijesna osobnost i da je Apsolutno neosobni Brahman. Uistinu, kao što je rečeno u *Bhagavad-gīti,* taj neosobni Brahman osobni je sjaj Kṛṣṇe. Kṛṣṇa je, kao Svevišnja Božanska Osoba, uzrok svega. U *Brahma-saṁhiti* jasno je rečeno da je Kṛṣṇa Svevišnja Božanska Osoba, uzrok svih uzroka. Čak su i milijuni inkarnacija samo Njegove različite ekspanzije. Isto tako, i živa su bića ekspanzije Kṛṣṇe. Māyāvādī filozofi pogrešno misle da Kṛṣṇa gubi vlastito zasebno postojanje u Svojim mnogim ekspanzijama. Ta je misao materijalne naravi. Imamo iskustvo u materijalnom svijetu da stvar, kad se razdijeli u dijelove, gubi svoj izvorni identitet. No Māyāvādī filozofi ne uspijevaju shvatiti da Apsolutno znači da je jedan plus jedan jednako jedan, i da je jedan minus jedan također jednako jedan. Tako je u apsolutnom svijetu.
+
+Zbog nedostatka dovoljnog znanja u apsolutnoj znanosti sada smo prekriveni iluzijom i stoga mislimo da smo odvojeni od Kṛṣṇe. Iako smo odvojeni dijelovi Kṛṣṇe, ipak nismo različiti od Njega. Tjelesna razlika živih bića jest *māyā,* to jest nije stvarna činjenica. Svi smo mi namijenjeni tomu da zadovoljavamo Kṛṣṇu. Samo *māyom* Arjuna je mislio da je privremeni tjelesni odnos sa svojom rodbinom važniji od njegova vječnog duhovnog odnosa s Kṛṣṇom. Cjelokupno je učenje *Gīte* usmjereno tom cilju: da živo biće, kao Njegov vječni sluga, ne može biti odvojeno od Kṛṣṇe, a njegov osjećaj da je identitet odvojen od Kṛṣṇe zove se *māyā.* Živa bića, kao zasebni dijelovi i čestice Svevišnjeg, imaju svrhu koju trebaju ispuniti. Zaboravivši tu svrhu, od pamtivijeka se nalaze u različitim tijelima, kao ljudi, životinje, polubogovi itd. Takve tjelesne razlike nastaju zaboravom transcendentalnog služenja Gospodinu. No kad se netko bavi transcendentalnim služenjem putem svjesnosti Kṛṣṇe, odmah se oslobađa te iluzije. Takvo čisto znanje čovjek može steći samo od vjerodostojnog duhovnog učitelja i tako izbjeći zabludu da je živo biće jednako Kṛṣṇi. Savršeno je znanje da je Svevišnja Duša, Kṛṣṇa, vrhovno utočište svih živih bića, a odbacivši takvo utočište, živa bića bivaju zavedena materijalnom energijom, zamišljajući da imaju zaseban identitet. Tako, pod različitim mjerilima materijalnog identiteta, postaju zaboravna na Kṛṣṇu. Kad se, međutim, takva zavedena živa bića utvrde u svjesnosti Kṛṣṇe, treba shvatiti da su na stazi oslobođenja, kao što potvrđuje *Bhāgavatam: muktir hitvānyathā rūpaṁ svarūpeṇa vyavasthitiḥ.* Oslobođenje znači biti utvrđen u svom konstitucionalnom položaju vječnog sluge Kṛṣṇe (svjesnost Kṛṣṇe).
