@@ -83,7 +83,7 @@ vāyur nāvam ivāmbhasi
 
 
 
-"of a boat on the water is swept away by a strong wind, even one of the senses on which the mind focuses can carry away a man's intelligence." (Bg. 2.67)
+"As a boat on the water is swept away by a strong wind, even one of the senses on which the mind focuses can carry away a man's intelligence." (Bg. 2.67)
 
 
 
