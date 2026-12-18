@@ -32,15 +32,11 @@ These representatives of attachment and envy are very much unfavorable for advan
 
 When one is spiritually advanced he can no longer be attracted by the lumps of flesh and blood which are the breasts of young women. The word nirantarau is significant because although the breasts are situated in different locations, the action is the same. We should not make any distinction between attachment and envy. As described in Bhagavad-gītā, they are both products of rajo-guṇa:
 
-śrī-bhagavān uvāca
-
-kāma eṣa krodha eṣa
-
-rajo-guṇa-samudbhavaḥ
-
-mahāśano mahā-pāpmā
-
-viddhy enam iha vairiṇam
+> śrī-bhagavān uvāca
+> kāma eṣa krodha eṣa
+> rajo-guṇa-samudbhavaḥ
+> mahāśano mahā-pāpmā
+> viddhy enam iha vairiṇam
 
 "The Blessed Lord said: It is lust only, Arjuna, which is born of contact with the material modes of passion and later transformed into wrath, and which is the all-devouring, sinful enemy of this world." (Bg. 3.37)
 

@@ -16,11 +16,9 @@ Lord Brahmājī said to Nārada that his impression that Brahmā was not the sup
 
 In this verse Brahmājī clears up the wrong impression held by the less intelligent and affirms that he creates the universal variegatedness after the potential creation by the glaring effulgence of Lord Śrī Kṛṣṇa. Brahmājī has separately also given this statement in the saṁhitā known as the Brahma-saṁhitā, and he says there:
 
-yasya prabhā prabhavato jagad-aṇḍa-koṭikoṭiṣv aśeṣa-vasudhādi-aśeṣa-bhūtam
-
-tad brahma niṣkalam anantam aśeṣa-bhūtam
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> yasya prabhā prabhavato jagad-aṇḍa-koṭikoṭiṣv aśeṣa-vasudhādi-aśeṣa-bhūtam
+> tad brahma niṣkalam anantam aśeṣa-bhūtam
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 "I worship the Supreme Personality of Godhead Govinda, the primeval Lord whose effulgence of His transcendental body, known as the brahmajyoti, unlimited, unfathomed and all-pervasive, is the cause of the creation of unlimited numbers of planets, etc., with varieties of climates and specific conditions of life."
 

@@ -14,13 +14,10 @@
 
 The word vidanti refers to one who knows something or enjoys something. When a person is properly instructed by a spiritual master and understands transcendental bliss, he enjoys life. As stated in Bhagavad-gītā:
 
-brahma-bhūtaḥ prasannātmā
-
-na śocati na kāṅkṣati
-
-samaḥ sarveṣu bhūteṣu
-
-mad-bhaktiṁ labhate parām
+> brahma-bhūtaḥ prasannātmā
+> na śocati na kāṅkṣati
+> samaḥ sarveṣu bhūteṣu
+> mad-bhaktiṁ labhate parām
 
 "One who is thus transcendentally situated at once realizes the Supreme Brahman. He never laments nor desires to have anything; he is equally disposed to every living entity. In that state he attains pure devotional service unto Me." (Bg. 18.54)
 

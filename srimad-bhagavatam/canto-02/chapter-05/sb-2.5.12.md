@@ -14,9 +14,8 @@
 
 As will be more clearly explained in the next verse, the illusory potency of the Lord bewilders the less intelligent to accept Brahmājī, or for that matter any other person, as the Supreme Lord. Brahmājī, however, refuses to be called this, and he directly offers his respectful obeisances unto Lord Vāsudeva, or Śrī Kṛṣṇa the Personality of Godhead, as he has already offered the same respects to Him in the Brahma-saṁhitā:
 
-īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ
-
-anādir ādir govindaḥ sarva-kāraṇa-kāraṇam
+> īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ
+> anādir ādir govindaḥ sarva-kāraṇa-kāraṇam
 
 "The Supreme Lord is the Personality of Godhead Śrī Kṛṣṇa, the primeval Lord in His transcendental body, and the ultimate cause of all causes. I worship that primeval Lord Govinda."
 

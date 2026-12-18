@@ -14,13 +14,10 @@
 
 Being affected by the conditioning of matter, Māyāvādī philosophers cannot see the difference between the Supreme Lord and the living entity. When the sun is reflected in a pot of water, the sun knows that there is no difference between him and the reflected sun in the water. Those in ignorance, however, perceive that there are many small suns reflected in each and every pot. As far as the brilliance is concerned, there is brilliance both in the original sun and in the reflections, but the reflections are small, whereas the original sun is very large. Vaiṣṇava philosophers conclude that the living entity is simply a small sample of the original Supreme Personality of Godhead. Qualitatively, God and the living entities are one, but quantitatively the living entities are small fragments of the Supreme Personality of Godhead. The Supreme Lord is full, powerful and opulent. In the previous verse, the Lord says, "My dear friend, you and I are not different." This nondifference refers to qualitative oneness, for it was not necessary for the Paramātmā, the Supreme Personality, to remind the conditioned soul that he is not one in quantity. The self-realized soul never thinks that he and the Supreme Personality of Godhead are one in every respect. Although he and the Supreme Personality of Godhead are one in quality, the living entity is prone to forget his spiritual identity, whereas the Supreme Personality never forgets. This is the difference between lipta and alipta. The Supreme Personality of Godhead is eternally alipta, uncontaminated by the external energy. The conditioned soul, however, being in contact with material nature, forgets his real identity; therefore when he sees himself in the conditioned state, he identifies himself with the body. For the Supreme Personality of Godhead, however, there is no difference between the body and the soul. He is completely soul; He has no material body. Although the Supersoul, Paramātmā, and the individual soul are both within the body, the Supersoul is devoid of designation, whereas the conditioned soul is designated by his particular type of body. The Supersoul is called antaryāmī, and He is extensive. This is confirmed in Bhagavad-gītā:
 
-kṣetrajñaṁ cāpi māṁ viddhi
-
-sarva-kṣetreṣu bhārata
-
-kṣetra-kṣetrajñayor jñānaṁ
-
-yat taj jñānaṁ mataṁ mama
+> kṣetrajñaṁ cāpi māṁ viddhi
+> sarva-kṣetreṣu bhārata
+> kṣetra-kṣetrajñayor jñānaṁ
+> yat taj jñānaṁ mataṁ mama
 
 "O scion of Bharata, you should understand that I am also the knower in all bodies, and to understand this body and its owner is called knowledge. That is My opinion." (Bg. 13.3)
 
@@ -30,13 +27,10 @@ yatholmukād visphuliṅgād dhūmād vāpi sva-sambhavāt apy ātmatvenābhimat
 
 Fire has different features. There is flame, the sparks and the smoke. Although these are one in quality, there is still a difference between the fire, the flame, the spark and the smoke. The living entity becomes conditioned, but the Supreme Personality of Godhead is different because He does not become conditioned at any point. In the Vedas it is stated: ātmā tathā pṛthag draṣṭā bhagavān brahma-saṁjñitaḥ. Ātmā is the individual soul as well as the Supreme Personality of Godhead, who is the seer of everything. Although both are spirit, there is always a difference. In the smṛti it is also said: yathāgneḥ kṣudrā visphuliṅgā vyuccaranti. Just as sparks manifest in a large fire, similarly the small individual souls are present in the big spiritual flame. In Bhagavad-gītā Lord Kṛṣṇa says:
 
-mayā tatam idaṁ sarvaṁ
-
-jagad avyakta-mūrtinā
-
-mat-sthāni sarva-bhūtāni
-
-na cāhaṁ teṣv avasthitaḥ
+> mayā tatam idaṁ sarvaṁ
+> jagad avyakta-mūrtinā
+> mat-sthāni sarva-bhūtāni
+> na cāhaṁ teṣv avasthitaḥ
 
 "By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them." (Bg. 9.4)
 

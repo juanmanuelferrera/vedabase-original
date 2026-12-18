@@ -11,11 +11,9 @@ If even the higher planets in this universe are subject to birth and death, why 
 
 sahasra-yuga-paryantam
 
-ahar yad brahmaṇo viduḥ
-
-rātriṁ yuga-sahasrāntāṁ
-
-te 'ho-rātra-vido janāḥ
+> ahar yad brahmaṇo viduḥ
+> rātriṁ yuga-sahasrāntāṁ
+> te 'ho-rātra-vido janāḥ
 
 
 
@@ -27,13 +25,10 @@ One yuga covers 4,300,000 years. This number multiplied by one thousand is calcu
 
 
 
-avyaktād vyaktayaḥ sarvāḥ
-
-prabhavanty ahar-āgame
-
-rātry-āgame pralīyante
-
-tatraivāvyakta-saṁjñake
+> avyaktād vyaktayaḥ sarvāḥ
+> prabhavanty ahar-āgame
+> rātry-āgame pralīyante
+> tatraivāvyakta-saṁjñake
 
 
 
@@ -41,13 +36,10 @@ tatraivāvyakta-saṁjñake
 
 
 
-bhūta-grāmaḥ sa evāyaṁ
-
-bhūtvā bhūtvā pralīyate
-
-rātry-āgame 'vaśaḥ pārtha
-
-prabhavaty ahar-āgame
+> bhūta-grāmaḥ sa evāyaṁ
+> bhūtvā bhūtvā pralīyate
+> rātry-āgame 'vaśaḥ pārtha
+> prabhavaty ahar-āgame
 
 
 
@@ -55,13 +47,10 @@ prabhavaty ahar-āgame
 
 
 
-paras tasmāt tu bhāvo 'nyo
-
-'vyakto 'vyaktāt sanātanaḥ
-
-yaḥ sa sarveṣu bhūteṣu
-
-naśyatsu na vinaśyati
+> paras tasmāt tu bhāvo 'nyo
+> 'vyakto 'vyaktāt sanātanaḥ
+> yaḥ sa sarveṣu bhūteṣu
+> naśyatsu na vinaśyati
 
 
 
@@ -77,13 +66,10 @@ In Vedic literatures there is a good deal of information about the material and 
 
 
 
-nāsato vidyate bhāvo
-
-nābhāvo vidyate sataḥ
-
-ubhayor api dṛṣṭo 'ntas
-
-tv anayos tattva-darśibhiḥ
+> nāsato vidyate bhāvo
+> nābhāvo vidyate sataḥ
+> ubhayor api dṛṣṭo 'ntas
+> tv anayos tattva-darśibhiḥ
 
 
 
@@ -95,13 +81,10 @@ Real pleasure is Kṛṣṇa, whereas material pleasure, which is temporary, is 
 
 
 
-na tad bhāsayate sūryo
-
-na śaśāṅko na pāvakaḥ
-
-yad gatvā na nivartante
-
-tad dhāma paramaṁ mama
+> na tad bhāsayate sūryo
+> na śaśāṅko na pāvakaḥ
+> yad gatvā na nivartante
+> tad dhāma paramaṁ mama
 
 
 
@@ -113,13 +96,10 @@ The spiritual world is called unmanifested because it cannot be perceived by mat
 
 
 
-avyakto 'kṣara ity uktas
-
-tam āhuḥ paramāṁ gatim
-
-yaṁ prāpya na nivartante
-
-tad dhāma paramaṁ mama
+> avyakto 'kṣara ity uktas
+> tam āhuḥ paramāṁ gatim
+> yaṁ prāpya na nivartante
+> tad dhāma paramaṁ mama
 
 
 
@@ -131,13 +111,10 @@ Everyone, then, should try to go to that dhāma paramam-Kṛṣṇa's supreme ab
 
 
 
-puruṣaḥ sa paraḥ pārtha
-
-bhaktyā labhyas tv ananyayā
-
-yasyāntaḥ-sthāni bhūtāni
-
-yena sarvam idaṁ tatam
+> puruṣaḥ sa paraḥ pārtha
+> bhaktyā labhyas tv ananyayā
+> yasyāntaḥ-sthāni bhūtāni
+> yena sarvam idaṁ tatam
 
 
 
@@ -161,9 +138,8 @@ What is the puruṣaḥ, the Supreme Person, like? Yasyāntaḥ-sthāni bhūtān
 
 
 
-premāñjana-cchurita-bhakti-vilocanena
-
-santaḥ sadaiva hṛdayeṣu vilokayanti
+> premāñjana-cchurita-bhakti-vilocanena
+> santaḥ sadaiva hṛdayeṣu vilokayanti
 
 
 
@@ -175,13 +151,10 @@ Due to our material bondage, the covering of the material senses, we cannot unde
 
 
 
-ayi nanda-tanuja kiṅkaraṁ
-
-patitaṁ māṁ viṣame bhavāmbudhau
-
-kṛpayā tava pāda-paṅkaja-
-
-sthita-dhūlī-sadṛśaṁ vicintaya
+> ayi nanda-tanuja kiṅkaraṁ
+> patitaṁ māṁ viṣame bhavāmbudhau
+> kṛpayā tava pāda-paṅkaja-
+> sthita-dhūlī-sadṛśaṁ vicintaya
 
 
 
@@ -205,13 +178,10 @@ The Śaṅkarites and Buddhists claim that the world beyond is void, but *Bhagav
 
 
 
-brahma-bhūtaḥ prasannātmā
-
-na śocati na kāṅkṣati
-
-samaḥ sarveṣu bhūteṣu
-
-mad-bhaktiṁ labhate parām
+> brahma-bhūtaḥ prasannātmā
+> na śocati na kāṅkṣati
+> samaḥ sarveṣu bhūteṣu
+> mad-bhaktiṁ labhate parām
 
 
 

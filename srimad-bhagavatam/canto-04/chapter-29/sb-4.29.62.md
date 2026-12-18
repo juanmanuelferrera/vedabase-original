@@ -16,13 +16,10 @@ As long as one is absorbed in the bodily conception, his activities are performe
 
 Karma is the aggregate of fruitive activities conducted to make this body comfortable or uncomfortable. We have actually seen that when one man was about to die he requested his physician to give him a chance to live four more years so that he could finish his plans. This means that while dying he was thinking of his plans. After his body was destroyed, he doubtlessly carried his plans with him by means of the subtle body composed of mind, intelligence and ego. Thus he would get another chance by the grace of the Supreme Lord, the Supersoul, who is always within the heart.
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas am I to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 

@@ -32,13 +32,10 @@ These three verses explain how the material body of the living entity is under t
 
 The living entity is always being influenced by the three qualities-sattva (goodness), rajah (passion) and tamah (ignorance). This is also confirmed in Bhagavad-gītā:
 
-tribhir guṇa-mayair bhāvair
-
-ebhiḥ sarvam idaṁ jagat
-
-mohitaṁ nābhijānāti
-
-mām ebhyaḥ param avyayam
+> tribhir guṇa-mayair bhāvair
+> ebhiḥ sarvam idaṁ jagat
+> mohitaṁ nābhijānāti
+> mām ebhyaḥ param avyayam
 
 "Deluded by the three modes [goodness, passion and ignorance], the whole world does not know Me, who am above the modes and inexhaustible." (Bg. 7.13)
 

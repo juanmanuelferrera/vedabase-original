@@ -21,13 +21,10 @@ Just as a dog wanders here and there for a piece of bread or punishment, the liv
 
 "Persons who are actually intelligent and philosophically inclined should endeavor only for that purposeful end which is not obtainable even by wandering from the topmost planet [Brahmaloka] down to the lowest planet [Pātāla]. As far as happiness derived from sense enjoyment is concerned, it can be obtained automatically in course of time, just as in course of time we obtain miseries even though we do not desire them." (Bhāg. 1.5.18) One should simply try to develop his Kṛṣṇa consciousness and not waste his time trying to improve his material condition. Actually the material condition cannot be improved. The process of improvement means accepting another miserable condition. However, if we endeavor to improve our Kṛṣṇa consciousness, the distresses of material life will disappear without extraneous endeavor. Kṛṣṇa therefore promises:
 
-kṣipraṁ bhavati dharmātmā
-
-śaśvac-chāntiṁ nigacchati
-
-kaunteya pratijānīhi
-
-na me bhaktaḥ praṇaśyati
+> kṣipraṁ bhavati dharmātmā
+> śaśvac-chāntiṁ nigacchati
+> kaunteya pratijānīhi
+> na me bhaktaḥ praṇaśyati
 
 "He quickly becomes righteous and attains lasting peace. O son of Kuntī, declare it boldly that My devotee never perishes." (Bg. 9.31)
 

@@ -29,9 +29,8 @@ māṁ ca yo 'vyabhicāreṇa
 
 bhakti-yogena sevate
 
-sa guṇān samatītyaitān
-
-brahma-bhūyāya kalpate
+> sa guṇān samatītyaitān
+> brahma-bhūyāya kalpate
 
 "One who engages in full devotional service, who does not fall down in any circumstance, at once transcends the modes of material nature and thus comes to the level of Brahman." (Bg. 14.26)
 

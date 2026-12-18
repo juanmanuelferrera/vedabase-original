@@ -5,13 +5,10 @@ Choosing Human and Animal Lives
 
 
 
-oṁ ajñāna-timirāndhasya
-
-jñānāñjana-śalākayā
-
-cakṣur unmīlitaṁ yena
-
-tasmai śrī-gurave namaḥ
+> oṁ ajñāna-timirāndhasya
+> jñānāñjana-śalākayā
+> cakṣur unmīlitaṁ yena
+> tasmai śrī-gurave namaḥ
 
 
 
@@ -35,13 +32,10 @@ Those who are serious students of Vedic literature accept authority. *Bhagavad-g
 
 
 
-imaṁ vivasvate yogaṁ
-
-proktavān aham avyayam
-
-vivasvān manave prāha
-
-manur ikṣvākave 'bravīt
+> imaṁ vivasvate yogaṁ
+> proktavān aham avyayam
+> vivasvān manave prāha
+> manur ikṣvākave 'bravīt
 
 
 
@@ -53,23 +47,14 @@ If we study *Bhagavad-gītā* according to academic knowledge or according to ou
 
 
 
-evaṁ paramparā-prāptam
-
-imaṁ rājarṣayo viduḥ
-
-sa kāleneha mahatā
-
-yogo naṣṭaḥ parantapa
-
-
-
-sa evāyaṁ mayā te 'dya
-
-yogaḥ proktaḥ purātanaḥ
-
-bhakto 'si me sakhā ceti
-
-rahasyaṁ hy etad uttamam
+> evaṁ paramparā-prāptam
+> imaṁ rājarṣayo viduḥ
+> sa kāleneha mahatā
+> yogo naṣṭaḥ parantapa
+> sa evāyaṁ mayā te 'dya
+> yogaḥ proktaḥ purātanaḥ
+> bhakto 'si me sakhā ceti
+> rahasyaṁ hy etad uttamam
 
 
 
@@ -89,23 +74,14 @@ From Vedic literatures we can understand that this material world is only a part
 
 
 
-bhūmir āpo 'nalo vāyuḥ
-
-khaṁ mano buddhir eva ca
-
-ahaṅkāra itīyaṁ me
-
-bhinnā prakṛtir aṣṭadhā
-
-
-
-apareyam itas tv anyāṁ
-
-prakṛtiṁ viddhi me parām
-
-jīva-bhūtāṁ mahā-bāho
-
-yayedaṁ dhāryate jagat
+> bhūmir āpo 'nalo vāyuḥ
+> khaṁ mano buddhir eva ca
+> ahaṅkāra itīyaṁ me
+> bhinnā prakṛtir aṣṭadhā
+> apareyam itas tv anyāṁ
+> prakṛtiṁ viddhi me parām
+> jīva-bhūtāṁ mahā-bāho
+> yayedaṁ dhāryate jagat
 
 
 
@@ -117,13 +93,10 @@ There are many material universes clustered together, and all these universes co
 
 
 
-na tad bhāsayate sūryo
-
-na śaśāṅko na pāvakaḥ
-
-yad gatvā na nivartante
-
-tad dhāma paramaṁ mama
+> na tad bhāsayate sūryo
+> na śaśāṅko na pāvakaḥ
+> yad gatvā na nivartante
+> tad dhāma paramaṁ mama
 
 
 
@@ -135,23 +108,14 @@ That superior nature which is beyond this material nature is eternal. There is n
 
 
 
-paras tasmāt tu bhāvo 'nyo
-
-'vyakto 'vyaktāt sanātanaḥ
-
-yaḥ sa sarveṣu bhūteṣu
-
-naśyatsu na vinaśyati
-
-
-
-avyakto 'kṣara ity uktas
-
-tam āhuḥ paramāṁ gatim
-
-yaṁ prāpya na nivartante
-
-tad dhāma paramaṁ mama
+> paras tasmāt tu bhāvo 'nyo
+> 'vyakto 'vyaktāt sanātanaḥ
+> yaḥ sa sarveṣu bhūteṣu
+> naśyatsu na vinaśyati
+> avyakto 'kṣara ity uktas
+> tam āhuḥ paramāṁ gatim
+> yaṁ prāpya na nivartante
+> tad dhāma paramaṁ mama
 
 
 
@@ -167,23 +131,14 @@ We often say that God created this material world, and this means that God exist
 
 
 
-mayā tatam idaṁ sarvaṁ
-
-jagad avyakta-mūrtinā
-
-mat-sthāni sarva-bhūtāni
-
-ma cāhaṁ teṣv avasthitaḥ
-
-
-
-na ca mat-sthāni bhūtāni
-
-paśya me yogam aiśvaram
-
-bhūta-bhṛn na ca bhūta-stho
-
-mamātmā bhūta-bhāvanaḥ
+> mayā tatam idaṁ sarvaṁ
+> jagad avyakta-mūrtinā
+> mat-sthāni sarva-bhūtāni
+> ma cāhaṁ teṣv avasthitaḥ
+> na ca mat-sthāni bhūtāni
+> paśya me yogam aiśvaram
+> bhūta-bhṛn na ca bhūta-stho
+> mamātmā bhūta-bhāvanaḥ
 
 
 
@@ -199,23 +154,14 @@ At present Darwin's theory of the evolution of organic matter is very prominent 
 
 
 
-sarva-bhūtāni kaunteya
-
-prakṛtiṁ yān ti māmikām
-
-kalpa-kṣaye punas tāni
-
-kalpādau visṛjāmy aham
-
-
-
-prakṛtiṁ svām avaṣṭabhya
-
-visṛjāmi punaḥ punaḥ
-
-bhūta-grāmam imaṁ kṛtsnam
-
-avaśaṁ prakṛter vaśāt
+> sarva-bhūtāni kaunteya
+> prakṛtiṁ yān ti māmikām
+> kalpa-kṣaye punas tāni
+> kalpādau visṛjāmy aham
+> prakṛtiṁ svām avaṣṭabhya
+> visṛjāmi punaḥ punaḥ
+> bhūta-grāmam imaṁ kṛtsnam
+> avaśaṁ prakṛter vaśāt
 
 
 

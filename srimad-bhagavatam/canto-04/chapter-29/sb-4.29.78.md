@@ -14,13 +14,10 @@
 
 While in the subtle body, we create many plans to enjoy sense gratification. These plans are recorded in the spool of one's mind as bīja, the root of fruitive activities. In conditional life the living entity creates a series of bodies one after another, and this is called karma-bandhana. As explained in Bhagavad-gītā:
 
-yajñārthāt karmaṇo 'nyatra
-
-loko 'yaṁ karma-bandhanaḥ
-
-tad-arthaṁ karma kaunteya
-
-mukta-saṅgaḥ samācara
+> yajñārthāt karmaṇo 'nyatra
+> loko 'yaṁ karma-bandhanaḥ
+> tad-arthaṁ karma kaunteya
+> mukta-saṅgaḥ samācara
 
 "Work done as a sacrifice for Viṣṇu has to be performed, otherwise work binds one to this material world. Therefore, O son of Kuntī, perform your prescribed duties for His satisfaction, and in that way you will always remain unattached and free from bondage." (Bg. 3.9)
 

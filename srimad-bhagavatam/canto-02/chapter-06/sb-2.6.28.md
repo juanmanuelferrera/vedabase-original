@@ -14,9 +14,8 @@
 
 People in general are always anxious to have peace of mind or peace in the world, but they do not know how to achieve such a standard of peace in the world. Such peace in the world is obtainable by performances of sacrifice and by practicing austerity. In the Bhagavad-gītā the following prescription is recommended:
 
-bhoktāraṁ yajña-tapasāṁ sarva-loka-maheśvaram
-
-suhṛdaṁ sarva-bhūtānāṁ jñātvā māṁ śāntim ṛcchati
+> bhoktāraṁ yajña-tapasāṁ sarva-loka-maheśvaram
+> suhṛdaṁ sarva-bhūtānāṁ jñātvā māṁ śāntim ṛcchati
 
 (Bg. 5.29)
 

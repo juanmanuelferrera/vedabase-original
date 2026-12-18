@@ -14,9 +14,8 @@
 
 The supreme controlling summum bonum is the Personality of Godhead in His plenary portion of Paramātmā or the Supersoul manifestation. In the Bhagavad-gītā it is said:
 
-athavā bahunaitena kiṁ jñātena tavārjuna
-
-viṣṭabhyāham idaṁ kṛtsnam ekāṁśena sthito jagat
+> athavā bahunaitena kiṁ jñātena tavārjuna
+> viṣṭabhyāham idaṁ kṛtsnam ekāṁśena sthito jagat
 
 "All the controlling deities like Viṣṇu, Brahmā and Śiva are different manifestations of the Paramātmā feature of the Supreme Personality of Godhead Śrī Kṛṣṇa, and He exhibits himself in such manners by entering into each and every universe generated from Him." (Bg. 10.42) But still apparently there are divisions of the controller and controlled. For example, in the food-controlling department the controller of food is a person made of the same ingredients as the person who is controlled. Similarly, each and every individual in the material world is controlled by the higher demigods. For example, we have our senses, but the senses are controlled by superior controlling deities. We cannot see without light, and the supreme controller of light is the sun. The sun-god is in the sun planet, and we, the individual human beings or any other being on this earth, are all controlled by the sun-god as far as our eyes are concerned. Similarly, all the senses that we have are controlled by the superior demigods, who are also as much living entities as we are, but one is empowered while the other is controlled. The controlled living entity is called the adhyātmic person, and the controller is called the adhidaivic person. All these positions in the material world are due to different fruitive activities. Any individual living being can become the sun-god or even Brahmā or any other god in the upper planetary system by a higher grade of pious work, and similarly one becomes controlled by the higher demigods by lower grades of fruitive activities. So every individual living entity is subject to the supreme control of the Paramātmā, who puts everyone in different positions of the controller and the controlled.
 

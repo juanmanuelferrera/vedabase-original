@@ -5,13 +5,10 @@ We Are Not These Bodies
 
 
 
-dehī nityam avadhyo 'yaṁ
-
-dehe sarvasya bhārata
-
-tasmāt sarvāṇi bhūtāni
-
-na tvaṁ śocitum arhasi
+> dehī nityam avadhyo 'yaṁ
+> dehe sarvasya bhārata
+> tasmāt sarvāṇi bhūtāni
+> na tvaṁ śocitum arhasi
 
 
 
@@ -43,13 +40,10 @@ In *Bhagavad-gītā* Śrī Kṛṣṇa points out that all of our miseries are d
 
 
 
-mātrā-sparśās tu kaunteya
-
-śītoṣṇa-sukha-duḥkha-dāḥ
-
-āgamāpāyino 'nityās
-
-tāṁs titikṣasva bhārata
+> mātrā-sparśās tu kaunteya
+> śītoṣṇa-sukha-duḥkha-dāḥ
+> āgamāpāyino 'nityās
+> tāṁs titikṣasva bhārata
 
 
 
@@ -73,13 +67,10 @@ The body is composed of senses, and the senses are always hungry after their obj
 
 
 
-indriyāṇāṁ hi caratāṁ
-
-yan mano 'nuvidhīyate
-
-tad asya harati prajñāṁ
-
-vāyur nāvam ivāmbhasi
+> indriyāṇāṁ hi caratāṁ
+> yan mano 'nuvidhīyate
+> tad asya harati prajñāṁ
+> vāyur nāvam ivāmbhasi
 
 
 
@@ -91,19 +82,12 @@ It is imperative that we learn how to control the senses. The name gosvāmī is 
 
 
 
-bhogaiśvarya-prasaktānāṁ
-
-tayāpahṛta-cetasām
-
-vyavasāyātmikā buddhiḥ
-
-samādhau na vidhīyate
-
-
-
-traiguṇya-viṣayā vedā
-
-nistraiguṇyo bhavārjuna
+> bhogaiśvarya-prasaktānāṁ
+> tayāpahṛta-cetasām
+> vyavasāyātmikā buddhiḥ
+> samādhau na vidhīyate
+> traiguṇya-viṣayā vedā
+> nistraiguṇyo bhavārjuna
 
 nirdvandvo nitya-sattva-stho
 
@@ -135,13 +119,10 @@ Actually, material enjoyment is not enjoyment at all. Real enjoyment does not ce
 
 
 
-bhoktāraṁ yajña-tapasāṁ
-
-sarva-loka-maheśvaram
-
-suhṛdaṁ sarva-bhūtānāṁ
-
-jñātvā māṁ śāntim ṛcchati
+> bhoktāraṁ yajña-tapasāṁ
+> sarva-loka-maheśvaram
+> suhṛdaṁ sarva-bhūtānāṁ
+> jñātvā māṁ śāntim ṛcchati
 
 
 
@@ -157,13 +138,10 @@ God expanded into many, and we constitute those expansions. God is one without a
 
 
 
-mātrā-sparśās tu kaunteya
-
-śītoṣṇa-sukha-duḥkha-dāḥ
-
-āgamāpāyino 'nityās
-
-tāṁs titikṣasva bhārata
+> mātrā-sparśās tu kaunteya
+> śītoṣṇa-sukha-duḥkha-dāḥ
+> āgamāpāyino 'nityās
+> tāṁs titikṣasva bhārata
 
 
 
@@ -175,13 +153,10 @@ The gross material body is a result of the interaction of the modes of material 
 
 
 
-antavanta ime dehā
-
-nityasyoktāḥ śarīriṇaḥ
-
-anāśino 'prameyasya
-
-tasmād yudhyasva bhārata
+> antavanta ime dehā
+> nityasyoktāḥ śarīriṇaḥ
+> anāśino 'prameyasya
+> tasmād yudhyasva bhārata
 
 
 
@@ -189,13 +164,10 @@ tasmād yudhyasva bhārata
 
 
 
-guṇān etān atītya trīn
-
-dehī deha-samudbhavān
-
-janma-mṛtyu jarā-duḥkhair
-
-vimukto 'mṛtam aśnute
+> guṇān etān atītya trīn
+> dehī deha-samudbhavān
+> janma-mṛtyu jarā-duḥkhair
+> vimukto 'mṛtam aśnute
 
 
 

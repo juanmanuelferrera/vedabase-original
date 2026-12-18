@@ -14,13 +14,10 @@
 
 Because the Supreme Personality of Godhead is unknown to the conditioned soul, He is sometimes described in Vedic literatures as nirākāra, avijñāta or avāṅmānasa-gocara. Actually it is a fact that the Supreme Personality of Godhead cannot be perceived by material senses as far as His form, name, quality, pastimes or paraphernalia are concerned. However, when one is spiritually advanced, one can understand the name, form, qualities, pastimes and paraphernalia of the Supreme Lord. This is confirmed in Bhagavad-gītā:
 
-bhaktyā mām abhijānāti
-
-yāvān yaś cāsmi tattvataḥ
-
-tato māṁ tattvato jñātvā
-
-viśate tad-anantaram
+> bhaktyā mām abhijānāti
+> yāvān yaś cāsmi tattvataḥ
+> tato māṁ tattvato jñātvā
+> viśate tad-anantaram
 
 "One can understand the Supreme Personality as He is only by devotional service. And when one is in full consciousness of the Supreme Lord by such devotion, he can enter into the kingdom of God." (Bg. 18.55)
 

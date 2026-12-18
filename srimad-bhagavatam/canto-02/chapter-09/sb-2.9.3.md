@@ -18,9 +18,8 @@ The misconception of "I am the Lord," or "I am the Supreme," is more dangerous t
 
 The Supreme Truth is without any contamination of the illusory energy because He is the controller of that energy. The relative truths are apt to be engrossed with illusory energy. The best purpose is, however, served when one is directly facing the supreme truth, as when one faces the sun. The sun overhead in the sky is full of light, but when the sun is not in the visible sky, all is in darkness. Similarly, when one is face to face with the Supreme Lord, he is freed from all illusions, and one who is not so is in the darkness of illusory māyā. The Bhagavad-gītā confirms this as follows:
 
-māṁ ca yo 'vyabhicāreṇa bhakti-yogena sevate
-
-sa guṇān samatītyaitān brahma-bhūyāya kalpate
+> māṁ ca yo 'vyabhicāreṇa bhakti-yogena sevate
+> sa guṇān samatītyaitān brahma-bhūyāya kalpate
 
 (Bg. 14.26)
 

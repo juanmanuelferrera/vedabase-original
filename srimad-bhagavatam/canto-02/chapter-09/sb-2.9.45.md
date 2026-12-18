@@ -14,23 +14,18 @@
 
 In the Fifth Chapter of the First Canto of Śrīmad-Bhāgavatam, Nārada instructed the great sage Vyāsadeva as follows:
 
-atho mahā-bhāga bhavān amogha-dṛk
-
-śuci-śravāḥ satya-rato dhṛta-vrataḥ
-
-urukramas yākhila-bandha-muktaye
-
-samādhinānusmara tad viceṣṭitam
+> atho mahā-bhāga bhavān amogha-dṛk
+> śuci-śravāḥ satya-rato dhṛta-vrataḥ
+> urukramas yākhila-bandha-muktaye
+> samādhinānusmara tad viceṣṭitam
 
 "O greatly fortunate, pious philosopher, your name and fame are universal, and you are fixed in the Absolute Truth with spotless character and infallible vision. I ask you to meditate upon the activities of the Personality of Godhead, whose activities are unparalleled."
 
 So in the disciplic succession of the Brahma-sampradāya, the practice of yoga meditation is not neglected. But because the devotees are bhakti-yogīs, they do not undertake the trouble to meditate upon the impersonal Brahman, but, as is indicated here, on Brahma Paramam or the Supreme Brahman. Brahman realization begins from the impersonal effulgence, but by further progress of such meditation, manifestation of the Supreme Soul, Paramātmā realization, takes place. And progressing further, realization of the Supreme Personality of Godhead is fixed. Śrī Nārada Muni, as the spiritual master of Vyāsadeva, knew very well the position of Vyāsadeva, and thus he certified the qualities of Śrīla Vyāsadeva as fixed in the Absolute Truth with great vow, etc. He advised meditation upon the transcendental activities of the Lord. Impersonal Brahman has no activities, but the Personality of Godhead has many activities, and all such activities are transcendental without any tinge of material quality. If the activities of the Supreme Brahman would have been material activities, then Nārada would not have advised Vyāsadeva to meditate upon them. And the Param Brahman is Lord Śrī Kṛṣṇa, as is confirmed in the Bhagavad-gītā. In the Tenth Chapter of the Bhagavad-gītā, when Arjuna realized the factual position of Lord Kṛṣṇa, he addressed Lord Kṛṣṇa in the following words:
 
-paraṁ brahma paraṁ dhāma pavitraṁ paramaṁ bhavān
-
-puruṣaṁ śāśvataṁ divyam ādi-devam ajaṁ vibhum
-
-āhus tvām ṛṣayaḥ sarve devarṣir nāradas tathā
+> paraṁ brahma paraṁ dhāma pavitraṁ paramaṁ bhavān
+> puruṣaṁ śāśvataṁ divyam ādi-devam ajaṁ vibhum
+> āhus tvām ṛṣayaḥ sarve devarṣir nāradas tathā
 
 asito devalo vyāsaḥ svayaṁ caiva bravīṣi me (Bg. 10.12-13)
 

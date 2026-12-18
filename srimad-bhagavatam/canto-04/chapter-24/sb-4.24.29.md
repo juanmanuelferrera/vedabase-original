@@ -20,11 +20,9 @@ cātur-varṇyaṁ mayā sṛṣṭaṁ guṇa-karma-vibhāgaśaḥ
 
 In civilized human society there are the divisions of brāhmaṇa, kṣatriya, vaiśya and śūdra, and everyone must properly execute his occupational duty in accordance to his division. Here it is described (sva-dharma-niṣṭhaḥ) that it doesn't matter whether one is a brāhmaṇa, kṣatriya, vaiśya or śūdra. If one sticks to his position and properly executes his particular duty, he is considered a civilized human being. Otherwise he is no better than an animal. It is also mentioned herein that whoever executes his occupational duty (sva-dharma) for one hundred births (for instance, if a brāhmaṇa continues to act as a brāhmaṇa), becomes eligible for promotion to Brahmaloka, the planet where Lord Brahmā lives. There is also a planet called Śivaloka, or Sadāśivaloka, which is situated in a marginal position between the spiritual and material worlds. If, after being situated in Brahmaloka, one becomes more qualified, he is promoted to Sadāśivaloka. Similarly, when one becomes even more qualified, he can attain the Vaikuṇṭhalokas. The Vaikuṇṭhalokas are targets for everyone, even the demigods, and they can be attained by a devotee who has no desire for material benefit. As indicated in Bhagavad-gītā, one does not escape material miseries even if he is elevated to Brahmaloka.
 
-ābrahma-bhuvanāl lokāḥ
-
-punar āvartino 'rjuna
-
-mām upetya tu kaunteya
+> ābrahma-bhuvanāl lokāḥ
+> punar āvartino 'rjuna
+> mām upetya tu kaunteya
 
 punar janma na vidyate
 
@@ -34,11 +32,9 @@ Similarly, one is not very safe even if he is promoted to Śivaloka, because the
 
 janma karma ca me divyam
 
-evaṁ yo vetti tattvataḥ
-
-tyaktvā dehaṁ punar janma
-
-naiti mām eti so 'rjuna
+> evaṁ yo vetti tattvataḥ
+> tyaktvā dehaṁ punar janma
+> naiti mām eti so 'rjuna
 
 "One who knows the transcendental nature of My appearance and activities does not, upon leaving the body, take his birth again in this material world, but attains My eternal abode, O Arjuna." (Bg. 4.9)
 

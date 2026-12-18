@@ -20,35 +20,21 @@ rātiṁ yuga-sahasrāntāṁ te 'horātravido janāḥ(Bg. 8.17)
 
 In the upper planetary system the duration of one complete day and night is equal to one complete year of this earth. This is accepted even by the modern scientist and testified by the astronauts. Similarly, in the region of still higher planetary systems, the duration of day and night is still greater than in the heavenly planets. The four yugas are calculated in terms of the heavenly calendars and accordingly are twelve thousand years in terms of the heavenly planets. This is called divya-yuga, and one thousand divya-yugas make one day of Brahmā. Creation during the day of Brahmā is called kalpa, and creation of Brahmā is called vikalpa, and when vikalpas are made possible by the breathing of Mahā-Viṣṇu they are called mahākalpa. There are regular and systematic cycles of these mahākalpas, vikalpas and kalpas, and in answer to Mahārāja Parīkṣit's question about them, Śukadeva Gosvāmī answered in the Prabhāsa-khaṇḍa of the Skanda Purāṇa, and they are as follows:
 
-prathamaḥ śvetakalpas ca dvitīyo nīlalohitaḥ
-
-vāmadevas tṛtīyas tu tato gāthāntaroparaḥ
-
-rauravaḥ pañcamaḥ proktaḥ ṣaṣṭhaḥ prāṇa iti smṛtaḥ
-
-saptamo 'tha bṛhatkalpaḥ kandarpo 'ṣṭamaḥ ucyate
-
-savyotha navamaḥ prokta īśāno daśamaḥ smṛtaḥ
-
-dhyāna ekādaśaḥ proktas tathā sārasvato 'paraḥ
-
-trayodaśa udānas tu garuḍo 'tha caturdaśaḥ
-
-kaurmaḥ pañcadaśo jñeyaḥ paurṇamāsī prajāpateḥ
-
-ṣoḍaśo nārasiṁhas tu samādhis tu tato 'paraḥ
-
-āgneyo viṣṇujaḥ sauraḥ somakalpas tato 'paraḥ
-
-dvāviṁśo bhāvanaḥ proktaḥ supumān iti cāparaḥ
-
-vaikuṇṭhaś cārciṣas tadvad vallīkalpas tato 'paraḥ
-
-saptaviṁśo 'tha vairājo gaurīkalpas tathāparaḥ
-
-māheśvaras tathā proktas tripuro yatra ghātitaḥ
-
-pitṛkalpas tathā cānte yaḥ kuhur brahmaṇaḥ smṛtaḥ
+> prathamaḥ śvetakalpas ca dvitīyo nīlalohitaḥ
+> vāmadevas tṛtīyas tu tato gāthāntaroparaḥ
+> rauravaḥ pañcamaḥ proktaḥ ṣaṣṭhaḥ prāṇa iti smṛtaḥ
+> saptamo 'tha bṛhatkalpaḥ kandarpo 'ṣṭamaḥ ucyate
+> savyotha navamaḥ prokta īśāno daśamaḥ smṛtaḥ
+> dhyāna ekādaśaḥ proktas tathā sārasvato 'paraḥ
+> trayodaśa udānas tu garuḍo 'tha caturdaśaḥ
+> kaurmaḥ pañcadaśo jñeyaḥ paurṇamāsī prajāpateḥ
+> ṣoḍaśo nārasiṁhas tu samādhis tu tato 'paraḥ
+> āgneyo viṣṇujaḥ sauraḥ somakalpas tato 'paraḥ
+> dvāviṁśo bhāvanaḥ proktaḥ supumān iti cāparaḥ
+> vaikuṇṭhaś cārciṣas tadvad vallīkalpas tato 'paraḥ
+> saptaviṁśo 'tha vairājo gaurīkalpas tathāparaḥ
+> māheśvaras tathā proktas tripuro yatra ghātitaḥ
+> pitṛkalpas tathā cānte yaḥ kuhur brahmaṇaḥ smṛtaḥ
 
 Therefore the thirty kalpas of Brahmā are: 1. Śvetakalpa, 2. Nīlalohita, 3. Vāmadeva, 4. Gāthāntara, 5. Raurava, 6. Prāṇa, 7. Bṛhatkalpa, 8. Kandarpa, 9. Savyotha, 10. Īśāna, 11. Dhyāna, 12. Sārasvata, 13. Udāna, 14. Garuḍa, 15. Kaurma, 16. Nārasiṁha, 17. Samādhi, 18. Āgneya, 19. Viṣṇuja, 20. Saura, 21. Somakalpa, 22. Bhāvana, 23. Supuma, 24. Vaikuṇṭha, 25. Arciṣa, 26. Vallīkalpa, 27. Vairāja, 28. Gaurīkalpa, 29. Māheśvara, 30. Paitṛkalpa.
 

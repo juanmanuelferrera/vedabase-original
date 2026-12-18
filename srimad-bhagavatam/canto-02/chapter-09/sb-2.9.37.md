@@ -30,11 +30,9 @@ Unto the devotees who are constantly engaged in the transcendental loving servic
 
 In the Gopāla-tāpanī Upaniṣad (Śruti) it is said that the Lord appeared before Brahmājī as "gopa-veśome purastād āvirbhūvaḥ": the Lord appeared before Brahmā as a cowboy, that is, as the original Personality of Godhead, Lord Śrī Kṛṣṇa, Govinda, who is later described by Brahmājī in his Brahma-saṁhitā:
 
-cintāmaṇi-prakara-sadmasu kalpavṛkṣalakṣāvṛteṣu surabhīr abhipālayantam
-
-lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi.
+> cintāmaṇi-prakara-sadmasu kalpavṛkṣalakṣāvṛteṣu surabhīr abhipālayantam
+> lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi.
 
 (Bs. 5.29)
 

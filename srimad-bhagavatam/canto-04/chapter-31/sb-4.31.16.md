@@ -20,13 +20,10 @@ The sunshine is light, the sun globe itself is light, and the sun-god is also li
 
 When one sleeps, the senses are inactive, but this does not mean that the senses are absent. When one is awakened, the senses become active again. Similarly, this cosmic creation is sometimes manifest and sometimes unmanifest. As stated in Bhagavad-gītā:
 
-bhūta-grāmaḥ sa evāyaṁ
-
-bhūtvā bhūtvā pralīyate
-
-rātry-āgame 'vaśaḥ pārtha
-
-prabhavaty ahar-āgame
+> bhūta-grāmaḥ sa evāyaṁ
+> bhūtvā bhūtvā pralīyate
+> rātry-āgame 'vaśaḥ pārtha
+> prabhavaty ahar-āgame
 
 "Again and again the day comes, and this host of beings is active, and again the night falls, O Pārtha, and they are helplessly dissolved." (Bg. 8.19)
 

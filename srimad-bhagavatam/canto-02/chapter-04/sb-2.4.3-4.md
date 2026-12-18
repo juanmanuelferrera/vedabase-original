@@ -28,51 +28,37 @@ The three activities of religion, economic development and sense gratification a
 
 "Lord Kṛṣṇa, who is the lover of many devotees (women), may embrace this fully surrendered maidservant or may trample me with His feet, or He may render me brokenhearted by not being present before me for a long duration of time, still He is nothing less than the Absolute Lord of my heart."
 
-Śrīla Rūpa Gosvāmī spoke thus:
-
-viracaya mayi daṇḍam dīna-bandho dayāṁ vā
-
-gatir iha na bhavattaḥ kācid anyā mamāsti
-
-nipatatu śata-koṭi-nirbharaṁ vā navāmbhaḥ
-
-tad api kila-payodaḥ stūyate cātakena
+> Śrīla Rūpa Gosvāmī spoke thus:
+> viracaya mayi daṇḍam dīna-bandho dayāṁ vā
+> gatir iha na bhavattaḥ kācid anyā mamāsti
+> nipatatu śata-koṭi-nirbharaṁ vā navāmbhaḥ
+> tad api kila-payodaḥ stūyate cātakena
 
 "O Lord of the poor, do what you like with me, give me either mercy or punishment, but in this world I have none to look after except Your Lordship. The cātaka bird always prays for the cloud, regardless of whether it showers, rains, or throws a thunderbolt."
 
 Śrīla Mādhavendra Purī, the grand-spiritual master of Lord Caitanya, took leave of all karma-kāṇḍīya obligations in the following words:
 
-sandhyā-vandana bhadram astu bhavato bhoḥ snāna tubhyaṁ namo
-
-bho devāḥ pitaraś ca tarpaṇa-vidhau nāhaṁ kṣamaḥ kṣamyatām
-
-yatra kvāpi niṣadya yādava-kulottamasya kaṁsa-dviṣaḥ
-
-smāraṁ smāram aghaṁ harāmi tad alaṁ manye kim anyena me
+> sandhyā-vandana bhadram astu bhavato bhoḥ snāna tubhyaṁ namo
+> bho devāḥ pitaraś ca tarpaṇa-vidhau nāhaṁ kṣamaḥ kṣamyatām
+> yatra kvāpi niṣadya yādava-kulottamasya kaṁsa-dviṣaḥ
+> smāraṁ smāram aghaṁ harāmi tad alaṁ manye kim anyena me
 
 "O my evening prayer, all good unto you. O my morning bath, I bid you good-bye. O demigods and forefathers, please excuse me. I am unable to perform any more offering for your pleasures. Now I have decided to free myself from all reactions of sins simply by remembering anywhere and everywhere the great descendant of Yadu and the great enemy of Kaṁsa [Lord Kṛṣṇa]. I think this is sufficient for me. So what is the use of further endeavors?"
 
-Śrīla Mādhavendra Purī said further:
-
-mugdhaṁ māṁ nigadantu nīti-nipuṇā bhrāntaṁ muhur vaidikāḥ
-
-mandaṁ bāndhava-sañcayā jaḍa-dhiyaṁ muktādarāḥ sodarāḥ
-
-unmattaṁ dhanino viveka-caturāḥ kāmam mahā-dāmbhikam
-
-moktuṁ na kṣāmate manāg api mano govinda-pāda-spṛhām
+> Śrīla Mādhavendra Purī said further:
+> mugdhaṁ māṁ nigadantu nīti-nipuṇā bhrāntaṁ muhur vaidikāḥ
+> mandaṁ bāndhava-sañcayā jaḍa-dhiyaṁ muktādarāḥ sodarāḥ
+> unmattaṁ dhanino viveka-caturāḥ kāmam mahā-dāmbhikam
+> moktuṁ na kṣāmate manāg api mano govinda-pāda-spṛhām
 
 "Let the sharp moralist accuse me of being illusioned; I do not mind it. Experts in Vedic activities may slander me as being misled, friends and relatives may call me frustrated, my brothers may call me a fool, the wealthy mammonites may point me out as mad, and the learned philosophers may assert that I am much too proud; still my mind does not budge an inch from the determination of serving the lotus feet of Govinda, though I be unable to do it."
 
 And also Prahlāda Mahārāja said:
 
-dharmārtha-kāma iti yo 'bhihitas trivarga
-
-īkṣā trayī naya-damau vividhā ca vārtā
-
-manye tad etad akhilaṁ nigamasya satyaṁ
-
-svātmārpaṇaṁ svasuhṛdaḥ paramasya puṁsaḥ
+> dharmārtha-kāma iti yo 'bhihitas trivarga
+> īkṣā trayī naya-damau vividhā ca vārtā
+> manye tad etad akhilaṁ nigamasya satyaṁ
+> svātmārpaṇaṁ svasuhṛdaḥ paramasya puṁsaḥ
 
 "Religion, economic development and sense gratification are celebrated as three means of attaining the path of salvation. Of these, īkṣā trayī especially, i.e., knowledge of the self, knowledge of fruitive acts and logic and also politics and economics, are different means of livelihood. All these are different subjects of Vedic education, and therefore I consider them temporary engagements. On the other hand, surrendering unto the Supreme Lord Viṣṇu is a factual gain in life, and I consider it the ultimate truth."
 

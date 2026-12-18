@@ -14,17 +14,15 @@
 
 The complete cosmic situation, both in the material and in the spiritual manifestations of the energies of the Lord, is working and moving first as the cause and then as the effect. But the original cause is the Supreme Personality of Godhead. Effects of the original cause become the cause of other effects, and thus everything, either permanent or temporary, is working as cause and effect. And because the Lord is the primeval cause of all persons and all energies, He is called the cause of all causes, as it is confirmed in the Brahma-saṁhitā as well as in the Bhagavad-gītā. The Brahma-saṁhitā affirms:
 
-īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ
-
-anādir ādir govindaḥ sarva-kāraṇa-kāraṇam
+> īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ
+> anādir ādir govindaḥ sarva-kāraṇa-kāraṇam
 
 (Bs. 5.1)
 
 And in the Bhagavad-gītā it is said:
 
-ahaṁ sarvasya prabhavo mattaḥ sarvaṁ pravartate
-
-iti matvā bhajante māṁ budhā bhāva-samanvitaḥ
+> ahaṁ sarvasya prabhavo mattaḥ sarvaṁ pravartate
+> iti matvā bhajante māṁ budhā bhāva-samanvitaḥ
 
 (Bg. 10.8)
 

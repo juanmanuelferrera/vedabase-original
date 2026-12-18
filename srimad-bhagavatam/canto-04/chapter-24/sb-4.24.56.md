@@ -18,23 +18,15 @@ In Bhagavad-gītā it is said that the Lord in the shape and form of death destr
 
 To say nothing of the karmīs, the jñānīs undergo severe austerities to attain the impersonal brahmajyoti, but because they do not find the lotus feet of the Lord, they fall down again into this material existence. Unless one is fully situated in unalloyed devotional service, there is no guarantee of liberation, even if one is elevated to the heavenly planets or to the impersonal Brahman effulgence. A devotee's achievement, however, is never lost by the influence of time. Even if a devotee cannot completely execute devotional service, in his next life he begins from the point where he left off. Such an opportunity is not given to the karmīs and jñānīs, whose achievements are destroyed. The bhakta's achievement is never destroyed, for it goes on perpetually, be it complete or incomplete. This is the verdict of all Vedic literatures.
 
-śrī-bhagavān uvāca
-
-pārtha naiveha nāmutra
-
-vināśas tasya vidyate
-
-na hi kalyāṇa-kṛt kaścid
-
-durgatiṁ tāta gacchati
-
-prāpya puṇya-kṛtāṁ lokān
-
-uṣitvā śāśvatīḥ samāḥ
-
-śucīnāṁ śrīmatāṁ gehe
-
-yoga-bhraṣṭo 'bhijāyate
+> śrī-bhagavān uvāca
+> pārtha naiveha nāmutra
+> vināśas tasya vidyate
+> na hi kalyāṇa-kṛt kaścid
+> durgatiṁ tāta gacchati
+> prāpya puṇya-kṛtāṁ lokān
+> uṣitvā śāśvatīḥ samāḥ
+> śucīnāṁ śrīmatāṁ gehe
+> yoga-bhraṣṭo 'bhijāyate
 
 "The Blessed Lord said: Son of Pṛthā, a transcendentalist engaged in auspicious activities does not meet with destruction either in this world or in the spiritual world; one who does good, My friend, is never overcome by evil. The unsuccessful yogī, after many, many years of enjoyment on the planets of the pious living entities, is born into a family of righteous people, or into a family of rich aristocracy." (Bg. 6.40-41).
 

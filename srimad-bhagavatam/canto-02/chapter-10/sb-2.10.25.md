@@ -16,13 +16,10 @@ Every human being is engaged in his particular occupational duty, and such activ
 
 Because they have been captivated by the external energy of the Supreme Lord, they have completely forgotten the Supreme Lord Viṣṇu, and thus they have taken it for granted that this life, as presently manifested under the conditions of material nature, is all in all for enjoying the highest amount of sense gratification. But such a wrong conception of life cannot give anyone the desired peace of mind, and thus in spite of all advancement of knowledge by using the resources of nature, no one is happy in this material civilization. The secret is that in every step they should try to execute sacrifices towards the path of world peace. The Bhagavad-gītā also advises the same secret in the following verses.
 
-sve sve karmaṇy abhirataḥ saṁsiddhiṁ labhate naraḥ
-
-sva-karmanir ataḥ siddhiṁ yathā vindati tac chṛṇu
-
-yataḥ pravṛttir bhūtānāṁ yena sarvam idaṁ tatam
-
-sva-karmaṇā tam abḥyarcya siddhiṁ vindati mānavaḥ
+> sve sve karmaṇy abhirataḥ saṁsiddhiṁ labhate naraḥ
+> sva-karmanir ataḥ siddhiṁ yathā vindati tac chṛṇu
+> yataḥ pravṛttir bhūtānāṁ yena sarvam idaṁ tatam
+> sva-karmaṇā tam abḥyarcya siddhiṁ vindati mānavaḥ
 
 The Lord said to Arjuna, "Just hear from Me how one can attain the highest perfection in life simply by discharging his specified occupational duty.
 

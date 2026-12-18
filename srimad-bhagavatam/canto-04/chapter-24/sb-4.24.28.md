@@ -25,13 +25,10 @@ Lord Śiva is rarely seen by common men, and similarly a person who is fully sur
 
 Lord Vāsudeva, or Kṛṣṇa, is described in Bhagavad-gītā as Puruṣottama. Actually He is the enjoyer (puruṣa) and the Supreme (uttama) as well. He is the enjoyer of everything—the prakṛti and the puruṣa. Being influenced by the three modes of material nature, the living entity tries to dominate material nature, but actually he is not the puruṣa (enjoyer) but prakṛti, as described in Bhagavad-gītā:
 
-apareyam itas tv anyāṁ
-
-prakṛtiṁ viddhi me parām
-
-jīva-bhūtāṁ mahā-bāho
-
-yayedaṁ dhāryate jagat
+> apareyam itas tv anyāṁ
+> prakṛtiṁ viddhi me parām
+> jīva-bhūtāṁ mahā-bāho
+> yayedaṁ dhāryate jagat
 
 "Besides this inferior nature, O mighty-armed Arjuna, there is a superior energy of Mine, which are all living entities who are struggling with material nature and are sustaining the universe." (Bg. 7.5)
 
@@ -48,9 +45,8 @@ By endeavoring to dominate material nature, the living entity simply struggles h
 
 Being above both the kṣara and akṣara, Lord Kṛṣṇa is described in Bhagavad-gītā as Puruṣottama:
 
-yasmāt kṣaram atīto 'ham
-
-akṣarād api cottamaḥ
+> yasmāt kṣaram atīto 'ham
+> akṣarād api cottamaḥ
 
 ato 'smi loke vede ca
 
@@ -60,25 +56,19 @@ prathitaḥ puruṣottamaḥ
 
 The impersonalists may say that Vāsudeva is the impersonal Brahman, but actually the impersonal Brahman is subordinate to Kṛṣṇa, as also confirmed in Bhagavad-gītā:
 
-brahmaṇo hi pratiṣṭhāham
-
-amṛtasyāvyayasya ca
-
-śāśvatasya ca dharmasya
-
-sukhasyaikāntikasya ca
+> brahmaṇo hi pratiṣṭhāham
+> amṛtasyāvyayasya ca
+> śāśvatasya ca dharmasya
+> sukhasyaikāntikasya ca
 
 "And I am the basis of the impersonal Brahman, which is the constitutional position of ultimate happiness, and which is immortal, imperishable and eternal." (Bg. 14.27)
 
 That Kṛṣṇa is the source of the impersonal Brahman is also confirmed in Brahma-saṁhitā: yasya prabhā prabhavato jagadaṇḍa-koṭi (Bs. 5.40). The impersonal Brahman is nothing but the effulgence or bodily rays of Kṛṣṇa, and in those bodily rays there are innumerable universes floating. Thus in all respects Kṛṣṇa is the Supreme Lord, and Lord Śiva is very satisfied with those who are completely surrendered to Him. Complete surrender is desired by Kṛṣṇa, as He indicates in the last chapter of Bhagavad-gītā :
 
-sarva-dharmān parityajya
-
-mām ekaṁ śaraṇaṁ vraja
-
-ahaṁ tvāṁ sarva-pāpebhyo
-
-mokṣayiṣyāmi mā śucaḥ
+> sarva-dharmān parityajya
+> mām ekaṁ śaraṇaṁ vraja
+> ahaṁ tvāṁ sarva-pāpebhyo
+> mokṣayiṣyāmi mā śucaḥ
 
 "Abandon all varieties of religion and just surrender unto Me. I shall deliver you from all sinful reaction. Do not fear." (Bg. 18.66)
 

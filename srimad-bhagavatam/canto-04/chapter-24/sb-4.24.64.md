@@ -32,13 +32,10 @@ The materialistic scientists' contention that living entities other than human b
 
 Remaining within the hearts of all living entities, the Lord bestows remembrance by which the living entities can enjoy certain things. Thus the living entities create their enjoyable honeycombs and then enjoy them. The example of the bees is appropriate because when bees try to enjoy their honeycomb, they have to suffer the bites of other bees. Because bees bite one another when they enjoy honey, they are not exclusively enjoying the sweetness of the honey, for there is also suffering. In other words, the living entities are subjected to the pains and pleasures of material enjoyment, whereas the Supreme Personality of Godhead, knowing their plans for sense enjoyment, is aloof from them. In the Upaniṣads the example is given of two birds sitting on a tree. One bird (the jīva, or living entity) is enjoying the fruits of that tree, and the other bird (Paramātmā) is simply witnessing. In the Bhagavad-gītā the Supreme Personality of Godhead as Paramātmā is described as upadraṣṭā (the overseer) and anumantā (the permitter).
 
-upadraṣṭānumantā ca
-
-bhartā bhoktā maheśvaraḥ
-
-paramātmeti cāpy ukto
-
-dehe 'smin puruṣaḥ paraḥ
+> upadraṣṭānumantā ca
+> bhartā bhoktā maheśvaraḥ
+> paramātmeti cāpy ukto
+> dehe 'smin puruṣaḥ paraḥ
 
 "Yet in this body there is another, a transcendental enjoyer, who is the Lord, the supreme proprietor, who exists as the overseer and permitter, and who is known as the Supersoul." (Bg. 13.23)
 

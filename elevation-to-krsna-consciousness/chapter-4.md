@@ -14,13 +14,10 @@ What is our position? This has been taught by Lord Caitanya Mahāprabhu, who tea
 
 
 
-na dhanaṁ na janaṁ na sundarīṁ
-
-kavitāṁ vā jagadīśa kāmaye
-
-mama janmani janmanīśvare
-
-bhavatād bhaktir ahaitukī tvayi
+> na dhanaṁ na janaṁ na sundarīṁ
+> kavitāṁ vā jagadīśa kāmaye
+> mama janmani janmanīśvare
+> bhavatād bhaktir ahaitukī tvayi
 
 
 
@@ -32,13 +29,10 @@ In this prayer the word jagadīśa means "Lord of the universe." Jagat means uni
 
 
 
-tribhir guṇamayair bhāvair
-
-ebhiḥ sarvam idaṁ jagat
-
-mohitaṁ nābhijānāti
-
-mām ebhyaḥ param avyayam
+> tribhir guṇamayair bhāvair
+> ebhiḥ sarvam idaṁ jagat
+> mohitaṁ nābhijānāti
+> mām ebhyaḥ param avyayam
 
 
 
@@ -54,11 +48,9 @@ We must know then for certain that there is a controller; that is the beginning 
 
 
 
-tava kara-kamala-vare nakham adbhuta-śṛṅgaṁ
-
-dalita-hiraṇyakaśipu-tanu-bhṛṅgam
-
-keśava dhṛta-narahari-rūpa jaya jagadīśa hare
+> tava kara-kamala-vare nakham adbhuta-śṛṅgaṁ
+> dalita-hiraṇyakaśipu-tanu-bhṛṅgam
+> keśava dhṛta-narahari-rūpa jaya jagadīśa hare
 
 
 
@@ -78,13 +70,10 @@ God's position, however, is not like this. In *Bhagavad-gītā* Kṛṣṇa asse
 
 
 
-mattaḥ parataraṁ nānyat
-
-kiñcid as ti dhanañjaya
-
-mayi sarvam idaṁ protaṁ
-
-sūtre maṇi-gaṇa iva
+> mattaḥ parataraṁ nānyat
+> kiñcid as ti dhanañjaya
+> mayi sarvam idaṁ protaṁ
+> sūtre maṇi-gaṇa iva
 
 
 
@@ -100,13 +89,10 @@ Another characteristic of God is that He has nothing to do. In the material worl
 
 
 
-na me pārthāsti kartavyaṁ
-
-triṣu lokeṣu kiñcana
-
-nānavāptam avāptavyaṁ
-
-varta eva ca karmaṇi
+> na me pārthāsti kartavyaṁ
+> triṣu lokeṣu kiñcana
+> nānavāptam avāptavyaṁ
+> varta eva ca karmaṇi
 
 
 
@@ -128,11 +114,9 @@ In *Bhagavad-gītā* Kṛṣṇa tells Arjuna:
 
 aham sarvasya prabhavo
 
-mattaḥ sarvaṁ pravartate
-
-iti matvā bhajante māṁ
-
-budhā bhāva-samanvitāḥ
+> mattaḥ sarvaṁ pravartate
+> iti matvā bhajante māṁ
+> budhā bhāva-samanvitāḥ
 
 
 
@@ -144,13 +128,10 @@ This means that Śrī Kṛṣṇa is the fountainhead of Lord Śiva and the orig
 
 
 
-mamaivāṁśo jīva-loke
-
-jīva-bhūtaḥ sanātanaḥ
-
-manaḥ-ṣaṣṭhānīndriyāṇi
-
-prakṛti-sthāni karṣati
+> mamaivāṁśo jīva-loke
+> jīva-bhūtaḥ sanātanaḥ
+> manaḥ-ṣaṣṭhānīndriyāṇi
+> prakṛti-sthāni karṣati
 
 
 
@@ -162,13 +143,10 @@ In the Brahma-saṁhitā Lord Brahmā explains that if we are looking for God, h
 
 
 
-premāñjana-cchurita-bhakti-vilocanena
-
-santaḥ sadaiva hṛdayeṣu vilokayanti
-
-yaṁ śyāmasundaram acintya-guṇa-svarūpaṁ
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> premāñjana-cchurita-bhakti-vilocanena
+> santaḥ sadaiva hṛdayeṣu vilokayanti
+> yaṁ śyāmasundaram acintya-guṇa-svarūpaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 
@@ -184,13 +162,10 @@ Our prayers should be directed to the Supreme Personality of Godhead and none el
 
 
 
-cintāmaṇi-prakara-sadmasu kalpa-vṛkṣa-
-
-lakṣāvṛteṣu surabhīr abhipālayantam
-
-lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> cintāmaṇi-prakara-sadmasu kalpa-vṛkṣa-
+> lakṣāvṛteṣu surabhīr abhipālayantam
+> lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 
@@ -206,23 +181,14 @@ What is the value of our form? This form will be changed after a few years, as s
 
 
 
-veṇuṁ kvaṇantam aravinda-dalāyatākṣaṁ
-
-barhāvataṁsam asitāmbuda-sundarāṅgam
-
-kandarpa-koṭi-kamanīya-viśeṣa-śobhaṁ
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
-
-
-
-aṅgāni yasya sakalendriya-vṛttimanti
-
-paśyanti pānti kalayanti ciraṁ jaganti
-
-ānanda-cinmaya-sad-ujjvala-vigrahasya
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> veṇuṁ kvaṇantam aravinda-dalāyatākṣaṁ
+> barhāvataṁsam asitāmbuda-sundarāṅgam
+> kandarpa-koṭi-kamanīya-viśeṣa-śobhaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> aṅgāni yasya sakalendriya-vṛttimanti
+> paśyanti pānti kalayanti ciraṁ jaganti
+> ānanda-cinmaya-sad-ujjvala-vigrahasya
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 
@@ -234,13 +200,10 @@ This form has nothing whatsoever to do with material forms. Impersonalists say, 
 
 
 
-brahmaṇo hi pratiṣṭhāham
-
-amṛtasyāvyayasya ca
-
-śāśvatasya ca dharmasya
-
-sukhasyaikāntikasya ca
+> brahmaṇo hi pratiṣṭhāham
+> amṛtasyāvyayasya ca
+> śāśvatasya ca dharmasya
+> sukhasyaikāntikasya ca
 
 
 
@@ -250,13 +213,10 @@ sukhasyaikāntikasya ca
 
 Kṛṣṇa certainly has form, but His form, as stated before, is sac-cid-ānanda-vigraha, eternal, full of bliss, and full of knowledge. The attributes of His transcendental body are summarized by Lord Brahmā in this way:
 
-īśvaraḥ paramaḥ kṛṣṇaḥ
-
-sac-cid-ānanda-vigrahaḥ
-
-anādir ādir govindaḥ
-
-sarva-kāraṇa-kāraṇam
+> īśvaraḥ paramaḥ kṛṣṇaḥ
+> sac-cid-ānanda-vigrahaḥ
+> anādir ādir govindaḥ
+> sarva-kāraṇa-kāraṇam
 
 
 
@@ -272,13 +232,10 @@ How can we describe God or understand His glories? It is not possible. God is un
 
 
 
-ayi nanda-tanuja kiṅkaraṁ
-
-patitaṁ māṁ viṣame bhavāmbudhau
-
-kṛpayā tava pāda-paṅkaja-
-
-sthita-dhūlī-sadṛśaṁ vicintaya
+> ayi nanda-tanuja kiṅkaraṁ
+> patitaṁ māṁ viṣame bhavāmbudhau
+> kṛpayā tava pāda-paṅkaja-
+> sthita-dhūlī-sadṛśaṁ vicintaya
 
 
 
@@ -294,13 +251,10 @@ From *Śrīmad-Bhāgavatam* we understand that when Kṛṣṇa departed from th
 
 
 
-bhūya eva mahā-bāho
-
-śṛṇu me paramaṁ vacaḥ
-
-yat te 'haṁ prīyamāṇāya
-
-vakṣyāmi hita-kāmyayā
+> bhūya eva mahā-bāho
+> śṛṇu me paramaṁ vacaḥ
+> yat te 'haṁ prīyamāṇāya
+> vakṣyāmi hita-kāmyayā
 
 
 
@@ -312,13 +266,10 @@ By hearing the words of Lord Kṛṣṇa and following them carefully, we will a
 
 
 
-tam eva śaraṇaṁ gaccha
-
-sarva-bhāvena bhārata
-
-tat-prasādāt parāṁ śāntiṁ
-
-sthānaṁ prāpsyasi śāśvatam
+> tam eva śaraṇaṁ gaccha
+> sarva-bhāvena bhārata
+> tat-prasādāt parāṁ śāntiṁ
+> sthānaṁ prāpsyasi śāśvatam
 
 
 

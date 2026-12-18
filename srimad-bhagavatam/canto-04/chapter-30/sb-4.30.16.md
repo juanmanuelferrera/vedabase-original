@@ -23,13 +23,10 @@ According to Vedic principles, a woman cannot have many husbands, although a hus
 
 One may act according to his own occupational duty just to satisfy the yajña-puruṣa, the Supreme Personality of Godhead. That is called apṛthag-dharma. Different limbs of the body may act in different ways, but the ultimate objective is to maintain the entire body. Similarly, if we work for the satisfaction of the Supreme Personality of Godhead, we will find that we satisfy everything. We should follow in the footsteps of the Pracetās, whose only aim was to satisfy the Supreme Lord. This is called apṛthag-dharma. According to Bhagavad-gītā:
 
-sarva-dharmān parityajya
-
-mām ekaṁ śaraṇaṁ vraja
-
-ahaṁ tvāṁ sarva-pāpebhyo
-
-mokṣayiṣyāmi mā śucaḥ
+> sarva-dharmān parityajya
+> mām ekaṁ śaraṇaṁ vraja
+> ahaṁ tvāṁ sarva-pāpebhyo
+> mokṣayiṣyāmi mā śucaḥ
 
 "Abandon all varieties of religion and just surrender unto Me. I shall deliver you from all sinful reaction. Do not fear." (Bg. 18.66)
 

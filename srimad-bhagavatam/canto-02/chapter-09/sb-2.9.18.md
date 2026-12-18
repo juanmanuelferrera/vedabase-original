@@ -16,12 +16,9 @@ In the beginning of the Śrīmad-Bhāgavatam it is stated that this great litera
 
 Following in the footsteps of Lord Brahmā, any person, even up to this day, can attain the same perfection by following the path of the paramahaṁsa as recommended herein. Lord Caitanya also approved of this method of self-realization for men in this age. One should first, with all conviction, believe in the Personality of Godhead Śrī Kṛṣṇa, and without making efforts to realize Him by speculative philosophy, one should prefer to hear about Him from the Śrīmad-Bhagavad-gītā and later on from the text of the Śrīmad-Bhāgavatam. He should hear such discourses from a person Bhāgavatam and not from the professional man, nor from the karmī, jñānī or yogī. That is the secret of learning the science. One does not need to be in the renounced order of life; he can remain in his present condition of life, but he must search out the association of a bona fide devotee of the Lord and hear from him the transcendental message of the Lord with faith and conviction. That is the path of the paramahaṁsa recommended herein. Amongst various holy names of the Lord, He is called also ajita, or one who can never be conquered by anyone else. Yet He can be conquered by the paramahaṁsa path, as is practically realized and shown by the great spiritual master Lord Brahmā. Lord Brahmā has personally recommended this paramahaṁsa-pantha in his own words as follows:
 
-jñāne prayāsam udapāsya namanta eva
-
-jīvanti sanmukharitāṁ bhavadīyavārtām
-
-sthāne sthitāḥ śruti-gatāṁ tanuvāṅmanobhir
-
-ye prāyaśo 'jita jito 'pyasi tais trilokyām
+> jñāne prayāsam udapāsya namanta eva
+> jīvanti sanmukharitāṁ bhavadīyavārtām
+> sthāne sthitāḥ śruti-gatāṁ tanuvāṅmanobhir
+> ye prāyaśo 'jita jito 'pyasi tais trilokyām
 
 Lord Brahmā said, "O my Lord Kṛṣṇa, a devotee who abandons the path of empiric philosophical speculation aimed at becoming merged in the existence of the Supreme and engages himself in hearing Your glories and activities from a bona fide sādhu, or saint, and who lives an honest life in the occupational engagement of his social life, can conquer Your sympathy and mercy even though You are ajita, or unconquerable by anyone." (Bhāg. 10.14.3) That is the path of the paramahaṁsas, which was personally followed by Lord Brahmā and later on recommended by him for attaining perfect success in life.

@@ -16,13 +16,10 @@ The Supreme Personality of Godhead, Hari, is the object for fulfilling the sense
 
 In the Hari-bhakti-sudhodaya there is the following verse:
 
-akṣiṇoḥ phalaṁ tvādṛśaṁ-darśanaṁ hi
-
-tanoḥ phalaṁ tvādṛśa-gatra-saṅgaḥ
-
-jihvā-phalaṁ tvādṛśa-kīrtanaṁ hi
-
-sudurlabha bhāgavataṁ hi loke.
+> akṣiṇoḥ phalaṁ tvādṛśaṁ-darśanaṁ hi
+> tanoḥ phalaṁ tvādṛśa-gatra-saṅgaḥ
+> jihvā-phalaṁ tvādṛśa-kīrtanaṁ hi
+> sudurlabha bhāgavataṁ hi loke.
 
 "O devotee of the Lord, the purpose of the visual sense is fulfilled simply by seeing you, and to touch your body is the fulfillment of this bodily touch. The tongue is meant for glorifying your qualifies because in this world it is very difficult to find a pure devotee of the Lord."
 

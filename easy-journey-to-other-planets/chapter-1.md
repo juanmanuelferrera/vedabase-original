@@ -261,19 +261,10 @@ This statement of the Russian astronomer is a confirmation of the information gi
 
 
 
-yasya prabhā prabhavato jagand-aṇḍa-koṭi-
-
-
-
-koṭiṣv aśeṣa-vasudhādi-vibhūti-bhinnam
-
-
-
-tad brahma niṣkalam anantam aśeṣa-bhūtaṁ
-
-
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> yasya prabhā prabhavato jagand-aṇḍa-koṭi-
+> koṭiṣv aśeṣa-vasudhādi-vibhūti-bhinnam
+> tad brahma niṣkalam anantam aśeṣa-bhūtaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 

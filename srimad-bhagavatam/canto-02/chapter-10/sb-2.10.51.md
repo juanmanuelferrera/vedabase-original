@@ -16,9 +16,8 @@
 
 Any question that is put forward may be answered by quoting the authority, and that satisfies the saner section. That is the system even in the law court. The best lawyer gives evidence from the past judgement of the court without taking much trouble to establish his case. This is called the paramparā system, and learned authorities follow it without manufacturing rubbish interpretations.
 
-īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ
-
-anādir ādir govindaḥ sarva-kāraṇa-kāraṇam
+> īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ
+> anādir ādir govindaḥ sarva-kāraṇa-kāraṇam
 
 Let us all obey the Supreme Lord whose hand is in everything, without exception.
 

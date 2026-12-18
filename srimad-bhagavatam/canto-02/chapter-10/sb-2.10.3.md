@@ -14,9 +14,8 @@
 
 In order to explain the ten divisional symptoms of the Śrīmad-Bhāgavatam, there are seven continuous verses. The first of these under reference pertains to the sixteen elementary manifestations of earth, water, etc., with material ego composed of material intelligence and mind, and the subsequent creation is a result of the reactions of the above-mentioned sixteen energies of the first puruṣa, the Mahā-Viṣṇu incarnation of Govinda, as is later on explained by Brahmā in his treatise the Brahma-saṁhitā as follows:
 
-yaḥ kāraṇārṇava-jale bhajati sma yoganidrām ananta-jagadaṇḍa-saromakūpaḥ
-
-ādhāra-śaktim avalambya parāṁ sva-mūrtiṁ
+> yaḥ kāraṇārṇava-jale bhajati sma yoganidrām ananta-jagadaṇḍa-saromakūpaḥ
+> ādhāra-śaktim avalambya parāṁ sva-mūrtiṁ
 
 govindam ādi-puruṣaṁ tamahaṁ bhajāmi (B.s. 5.47)
 

@@ -24,12 +24,9 @@ So Śrīmad-Bhāgavatam's categorization of the common man without any spiritual
 
 Human life is meant for earning values. This life is called arthadam, or that which can deliver values. And what is the greatest value of life? It is returning home, back to Godhead, as indicated in the Bhagavad-gītā (Bg. 8.15). One's selfishness must be aimed at the point of going back to Godhead. The ass does not know his self-interest, and it works very hard for others only. Similarly, a person who works very hard for others only, forgetting his personal interest available in the human form of life, is compared to the ass. In the Brahmā-vaivarta Purāṇa it is said:
 
-aśītiṁ caturaś caiva lakṣāṁs tāñ jīva-jātiṣu
-
-bhramadbhiḥ puruṣaiḥ prāpyaṁ mānuṣyaṁ janma-paryayāt
-
-tad apy abhalatāṁ jātaḥ teṣām ātmābhimāninām
-
-varākāṇām anāśritya govinda-caraṇa-dvayam
+> aśītiṁ caturaś caiva lakṣāṁs tāñ jīva-jātiṣu
+> bhramadbhiḥ puruṣaiḥ prāpyaṁ mānuṣyaṁ janma-paryayāt
+> tad apy abhalatāṁ jātaḥ teṣām ātmābhimāninām
+> varākāṇām anāśritya govinda-caraṇa-dvayam
 
 The human life is so important that even the demigods in the higher planets sometimes aspire after a human body on this earth because in the human body only can one easily go back to Godhead. And in spite of having obtained such an important body, if one does not reestablish his lost eternal relation with Govinda, Lord Kṛṣṇa, he is certainly a fool who has forgotten his self-interest. This human form of material body is obtained by a gradual process of evolution of one body after another in the cycle of 8,400,000 varieties of life. And the poor man, forgetting this importance for his own interest, involves himself in so many illusory engagements for uplifting the position of others as leader of political emancipation and economic development. There is no harm in trying for political emancipation or economic development, but one should not forget the real aim of life: all such philanthropic activities must be dovetailed to returning to Godhead. One who does not know this is compared to the ass who works only for others without their or his own welfare in mind.

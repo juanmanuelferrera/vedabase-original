@@ -23,13 +23,10 @@ In Bhagavad-gītā Lord Kṛṣṇa says:
 
 A person can be in full Kṛṣṇa consciousness and become happy and satisfied if he knows but three things—namely, that the Supreme Lord Kṛṣṇa is the enjoyer of all benefits, that He is the proprietor of everything, and that He is the supreme friend of all living entities. If one does not know this and functions instead under the bodily conception, he is always harassed by the tribulations offered by material nature. In actuality, the Supreme Lord is sitting by the side of everyone.
 
-īśvaraḥ sarva-bhūtānāṁ
-
-hṛd-deśe 'rjuna tiṣṭhati
-
-bhrāmayan sarva-bhūtāni
-
-yantrārūḍhāni māyayā
+> īśvaraḥ sarva-bhūtānāṁ
+> hṛd-deśe 'rjuna tiṣṭhati
+> bhrāmayan sarva-bhūtāni
+> yantrārūḍhāni māyayā
 
 "The Supreme Lord is situated in everyone's heart, O Arjuna, and is directing the wanderings of all living entities, who are seated as on a machine, made of the material energy." (Bg. 18.61).
 
@@ -37,13 +34,10 @@ The living entity and the Supersoul are sitting side by side in the same tree, b
 
 The word sakhāyam ("friend") is very significant in this verse because God is eternally present beside the living entity. The Supreme Lord is also described as suḥrdam (ever well-wisher). The Supreme Lord is always a well-wisher, just like a father or mother. Despite all the offenses of a son, the father and mother are always the son's well-wisher. Similarly, despite all our offenses and defiance of the desires of the Supreme Personality of Godhead, the Lord will give us immediate relief from all the hardships offered by material nature if we simply surrender unto Him. Lord Kṛṣṇa also confirmed in Bhagavad-gītā:
 
-daivī hy eṣā guṇa-mayī
-
-mama māyā duratyayā
-
-mām eva ye prapadyante
-
-māyām etāṁ taranti te
+> daivī hy eṣā guṇa-mayī
+> mama māyā duratyayā
+> mām eva ye prapadyante
+> māyām etāṁ taranti te
 
 "This divine energy of Mine, consisting of the three modes of material nature, is difficult to overcome. But those who have surrendered unto Me can easily cross beyond it." (Bg. 7.14)
 

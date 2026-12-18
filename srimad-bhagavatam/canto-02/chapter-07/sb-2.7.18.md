@@ -20,19 +20,13 @@ Material possessions, however alluring they may be, cannot be permanent possessi
 
 In the Bhagavad-gītā, the paraṁ dhāma of the Lord is described as follows:
 
-nirmāna-mohā jita-saṅga-doṣā
-
-adhyātma-nityā vinivṛtta-kāmāḥ
-
-dvandvair vimuktāḥ sukha-duḥkha-saṁjñair
-
-gacchanty amūḍhāḥ padam avyayaṁ tat
-
-na tad bhāsayate sūryo
-
-na śaśāṅko na pāvakaḥ
-
-yad gatvā na nivartante
+> nirmāna-mohā jita-saṅga-doṣā
+> adhyātma-nityā vinivṛtta-kāmāḥ
+> dvandvair vimuktāḥ sukha-duḥkha-saṁjñair
+> gacchanty amūḍhāḥ padam avyayaṁ tat
+> na tad bhāsayate sūryo
+> na śaśāṅko na pāvakaḥ
+> yad gatvā na nivartante
 
 tad dhāma paramaṁ mama (Bg. 15.5-6)
 

@@ -28,13 +28,10 @@
 
 In the Vedas it is stated: asaṅgo'yaṁ puruṣaḥ. The living entity is actually separate from material existence, for the soul is not material. In Bhagavad-gītā it is also said that the living entity is the superior energy, and the material elements—earth, water, fire, air and so on—are the inferior energy. The material elements are also described as bhinna, or separated energy. When the internal or superior energy comes in contact with the external energy, it is subjected to so many tribulations. In Bhagavad-gītā the Lord also says:
 
-mātrā-sparśās tu kaunteya
-
-śītoṣṇa-sukha-duḥkha-dāḥ
-
-āgamāpāyino 'nityās
-
-tāṁs titikṣasva bhārata
+> mātrā-sparśās tu kaunteya
+> śītoṣṇa-sukha-duḥkha-dāḥ
+> āgamāpāyino 'nityās
+> tāṁs titikṣasva bhārata
 
 "O son of Kuntī, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed." (Bg. 2.14)
 

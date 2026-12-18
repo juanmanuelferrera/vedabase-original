@@ -21,13 +21,10 @@ The proper process for approaching Kṛṣṇa was given to humanity by Lord Cai
 
 
 
-namo mahā-vadānyāya
-
-kṛṣṇa-prema-pradāya te
-
-kṛṣṇāya kṛṣṇa-caitanya-
-
-nāmne gaura-tviṣe namaḥ
+> namo mahā-vadānyāya
+> kṛṣṇa-prema-pradāya te
+> kṛṣṇāya kṛṣṇa-caitanya-
+> nāmne gaura-tviṣe namaḥ
 
 [Madhya 19.53]
 
@@ -41,13 +38,10 @@ For one who dies in Kṛṣṇa consciousness, as stated before, entrance into K
 
 
 
-mām upetya punar janma
-
-duḥkhālayam aśāśvatam
-
-nāpnuvanti mahātmānaḥ
-
-saṁsiddhiṁ paramāṁ gatāḥ
+> mām upetya punar janma
+> duḥkhālayam aśāśvatam
+> nāpnuvanti mahātmānaḥ
+> saṁsiddhiṁ paramāṁ gatāḥ
 
 
 
@@ -71,11 +65,9 @@ One may point out that although the devotees of Kṛṣṇa are trying to enter 
 
 
 
-ābrahma-bhuvanāl lokāḥ
-
-punar āvartino 'rjuna
-
-mām upetya tu kaunteya
+> ābrahma-bhuvanāl lokāḥ
+> punar āvartino 'rjuna
+> mām upetya tu kaunteya
 
 punar janma na vidyate
 

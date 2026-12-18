@@ -16,25 +16,19 @@
 
 Actually the so-called teachers or leaders of material society do not really know the goal of life. They are described in Bhagavad-gītā as māyayāpahṛta jñānāḥ. They appear to be very learned scholars, but actually the influence of the illusory energy has taken away their knowledge. Real knowledge means searching out Kṛṣṇa.
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas I am to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 
 All Vedic knowledge is meant for searching out Kṛṣṇa because Kṛṣṇa is the origin of everything. Janmādy asya yataḥ. In Bhagavad-gītā Kṛṣṇa says:
 
-na me viduḥ sura-gaṇāḥ
-
-prabhavaṁ na maharṣayaḥ
-
-aham ādir hi devānāṁ
-
-maharṣīṇāṁ ca sarvaśaḥ
+> na me viduḥ sura-gaṇāḥ
+> prabhavaṁ na maharṣayaḥ
+> aham ādir hi devānāṁ
+> maharṣīṇāṁ ca sarvaśaḥ
 
 "Neither the hosts of demigods nor the great sages know My origin, for, in every respect, I am the source of the demigods and the sages." (Bg. 10.2)
 

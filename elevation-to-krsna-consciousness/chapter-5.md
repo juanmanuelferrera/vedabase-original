@@ -22,13 +22,10 @@ That the Lord has various energies is confirmed in Vedic literatures. Yet the Su
 
 
 
-anejad ekaṁ manaso javīyo
-
-nainad devā āpnuvan pūrvam arṣat
-
-tad dhāvato 'nyān atyeti tiṣṭhat
-
-tasminn apo mātariśvā dadhāti
+> anejad ekaṁ manaso javīyo
+> nainad devā āpnuvan pūrvam arṣat
+> tad dhāvato 'nyān atyeti tiṣṭhat
+> tasminn apo mātariśvā dadhāti
 
 
 
@@ -44,23 +41,14 @@ In the Tenth Chapter of *Bhagavad-gītā*, Kṛṣṇa explains His different ma
 
 
 
-uccaiḥśravasam aśvānāṁ
-
-viddhi mām amṛtodbhavam
-
-airāvataṁ gajendrāṇāṁ
-
-narāṇāṁ ca narādhipam
-
-
-
-āyudhānām ahaṁ vajraṁ
-
-dhenūnām asmi kāmadhuk
-
-prajanaś cāsmi kandarpaḥ
-
-sarpāṇām asmi vāsukiḥ
+> uccaiḥśravasam aśvānāṁ
+> viddhi mām amṛtodbhavam
+> airāvataṁ gajendrāṇāṁ
+> narāṇāṁ ca narādhipam
+> āyudhānām ahaṁ vajraṁ
+> dhenūnām asmi kāmadhuk
+> prajanaś cāsmi kandarpaḥ
+> sarpāṇām asmi vāsukiḥ
 
 
 
@@ -72,13 +60,10 @@ Lord Kṛṣṇa further enumerated the many great manifestations of the materia
 
 
 
-athavā bahunaitena
-
-kiṁ jñātena tavārjuna
-
-viṣṭabhyāham idaṁ kṛtsnam
-
-ekāṁśena sthito jagat
+> athavā bahunaitena
+> kiṁ jñātena tavārjuna
+> viṣṭabhyāham idaṁ kṛtsnam
+> ekāṁśena sthito jagat
 
 
 
@@ -114,13 +99,10 @@ This chanting of Hare Kṛṣṇa extinguishes the blazing fire of material natu
 
 
 
-saṁsāra-dāvānala-līḍha-loka-
-
-trāṇāya kāruṇya-ghanāghanatvam
-
-prāptasya kalyāṇa-guṇārṇavasya
-
-vande guroḥ śrī-caraṇāravindam **
+> saṁsāra-dāvānala-līḍha-loka-
+> trāṇāya kāruṇya-ghanāghanatvam
+> prāptasya kalyāṇa-guṇārṇavasya
+> vande guroḥ śrī-caraṇāravindam **
 
 
 
@@ -140,13 +122,10 @@ In Vedic literatures it is said that in order to understand the transcendental s
 
 
 
-bahūnāṁ janmanām ante
-
-jñānavān māṁ prapadyate
-
-vāsudevaḥ sarvam iti
-
-sa mahātmā sudurlabhaḥ
+> bahūnāṁ janmanām ante
+> jñānavān māṁ prapadyate
+> vāsudevaḥ sarvam iti
+> sa mahātmā sudurlabhaḥ
 
 
 
@@ -170,23 +149,14 @@ Our present civilization is therefore a mistaken civilization because the mistak
 
 
 
-kāmam āśritya duṣpūraṁ
-
-dam bha-māna-madānvitāḥ
-
-mohād gṛhītvāsad-grāhān
-
-pravartante 'śuci-vratāḥ
-
-
-
-cintām aparimeyāṁ ca
-
-pralayāntām upāśritāḥ
-
-kāmopabhoga-paramā
-
-etāvad iti niścitāḥ
+> kāmam āśritya duṣpūraṁ
+> dam bha-māna-madānvitāḥ
+> mohād gṛhītvāsad-grāhān
+> pravartante 'śuci-vratāḥ
+> cintām aparimeyāṁ ca
+> pralayāntām upāśritāḥ
+> kāmopabhoga-paramā
+> etāvad iti niścitāḥ
 
 
 
@@ -198,23 +168,14 @@ The leaders, like the boatmen, are all illusioned. They mislead us into taking s
 
 
 
-na rūpam asyeha tathopalabhyate
-
-nānto na cādir na ca sampratiṣṭhā
-
-aśvattham enaṁ suvirūḍha-mūlam
-
-asaṅga-śastreṇa dṛḍhena chittvā
-
-
-
-tataḥ padaṁ tat parimārgitavyaṁ
-
-yasmin gatā na nivartanti bhūyaḥ
-
-tam eva cādyaṁ puruṣaṁ prapadye
-
-yataḥ pravṛttiḥ prasṛtā purāṇī
+> na rūpam asyeha tathopalabhyate
+> nānto na cādir na ca sampratiṣṭhā
+> aśvattham enaṁ suvirūḍha-mūlam
+> asaṅga-śastreṇa dṛḍhena chittvā
+> tataḥ padaṁ tat parimārgitavyaṁ
+> yasmin gatā na nivartanti bhūyaḥ
+> tam eva cādyaṁ puruṣaṁ prapadye
+> yataḥ pravṛttiḥ prasṛtā purāṇī
 
 
 

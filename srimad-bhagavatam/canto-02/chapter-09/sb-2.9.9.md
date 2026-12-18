@@ -16,9 +16,8 @@ The troubles of penance accepted by Lord Brahmā were certainly in the line of d
 
 Execution of bhakti-yoga is exactly like sitting on the lotus sprouted out of the abdomen of the transcendental Personality of Godhead, for Lord Brahmā was seated there. Brahmājī was able to please the Lord, and the Lord was also pleased to show Brahmājī His personal abode. Śrīla Jīva Gosvāmī narrates, in the comments of his Krama-sandarbha annotation of Śrīmad-Bhāgavatam, quotations from the Gārga Upaniṣad, Vedic evidence. It is said that Yājñavalkya described this transcendental abode of the Lord to Gārgī, and it is said there that the abode of the Lord is situated above the highest planet of the universe, namely Brahmaloka. This abode of the Lord, although described in the revealed scriptures like the Bhagavad-gītā and the Śrīmad-Bhāgavatam, remains only a myth for the less intelligent class of men with a poor fund of knowledge. Herein the word svadṛṣṭavadbhi is very significant. One who has actually realized his self realizes the transcendental form of one's self. Impersonal realization of self and the Supreme is not complete, because it is just an opposite conception of material personalities. The Personality of Godhead and the personalities of devotees of the Lord are all transcendental; they do not have material bodies. The material body is overcast with five kinds of miserable conditions, namely ignorance, material conception, attachment, hatred and absorption. As long as one is overwhelmed with these five kinds of material miseries, there is no question of entering into the Vaikuṇṭhalokas. Impersonal conception of one's self is just the negation of material personality, far from the positive existence of personal form. These personal forms of the transcendental abode will be explained in the following verses. Brahmājī also described this highest planet of the Vaikuṇṭhaloka as Goloka Vṛndāvana, where the Lord resides as a cowherd boy keeping transcendental surabhi cows and surrounded by hundreds and thousands of goddesses of fortune.
 
-cintāmaṇi-prakara-sadmasu kalpavṛkṣalakṣāvṛteṣu surabhīr abhipālayantam
-
-lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
+> cintāmaṇi-prakara-sadmasu kalpavṛkṣalakṣāvṛteṣu surabhīr abhipālayantam
+> lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
 
 govindam ādi-puruṣaṁ tam ahaṁ bhajāmi (Bs. 5.29)
 

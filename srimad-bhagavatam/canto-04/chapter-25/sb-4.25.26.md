@@ -14,13 +14,10 @@
 
 The first aphorism in the Vedānta-sūtra is athāto brahma jijñāsā. In the human form of life one should put many questions to himself and to his intelligence. In the various forms of life lower than human life the intelligence does not go beyond the range of life's primary necessities—namely eating, sleeping, mating and defending. Dogs, cats and tigers are always busy trying to find something to eat or a place to sleep, trying to defend and have sexual intercourse successfully. In the human form of life, however, one should be intelligent enough to ask what he is, why he has come into the world, what his duty is, who is the supreme controller, what is the difference between dull matter and the living entity, etc. There are so many questions, and the person who is actually intelligent should simply inquire about the supreme source of everything: athāto brahma jijñāsā. A living entity is always connected with a certain amount of intelligence, but in the human form of life the living entity must inquire about his spiritual identity. This is real human intelligence. It is said that one who is simply conscious of the body is no better than an animal, even though he be in the human form. In Bhagavad-gītā Śrī Kṛṣṇa says:
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas am I to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 

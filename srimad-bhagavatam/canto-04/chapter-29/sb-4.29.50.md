@@ -12,27 +12,20 @@
 
 **Śrī Hari, the Supreme Personality of Godhead, is the Supersoul and guide of all living entities who have accepted material bodies within this world. He is the supreme controller of all material activities in material nature. He is also our best friend, and everyone should take shelter at His lotus feet. In doing so, one's life will be auspicious.**
 
-In Bhagavad-gītā it is said:
-
-īśvaraḥ sarva-bhūtānāṁ
-
-hṛd-deśe 'rjuna tiṣṭhati
-
-bhrāmayan sarva-bhūtāni
-
-yantrārūḍhāni māyayā
+> In Bhagavad-gītā it is said:
+> īśvaraḥ sarva-bhūtānāṁ
+> hṛd-deśe 'rjuna tiṣṭhati
+> bhrāmayan sarva-bhūtāni
+> yantrārūḍhāni māyayā
 
 "The Supreme Lord is situated in everyone's heart, O Arjuna, and is directing the wanderings of all living entities, who are seated as on a machine, made of the material energy." (Bg. 18.61)
 
 The living entity is within the body, and the Supersoul, the Supreme Personality of Godhead, is also there. He is called antaryāmī and caitya-guru. As Lord Kṛṣṇa states in Bhagavad-gītā, He is controlling everything.
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mataḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mataḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas I am to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 

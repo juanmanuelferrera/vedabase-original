@@ -14,13 +14,10 @@ When Kṛṣṇa was present on this planet, He proved by His activities and opu
 
 
 
-mattaḥ parataraṁ nānyat
-
-kiñcid asti dhanañjaya
-
-mayi sarvam idaṁ protaṁ
-
-sūtre maṇi-gaṇā iva
+> mattaḥ parataraṁ nānyat
+> kiñcid asti dhanañjaya
+> mayi sarvam idaṁ protaṁ
+> sūtre maṇi-gaṇā iva
 
 
 
@@ -40,13 +37,10 @@ But how is it to be understood that the Supreme Lord is satisfied by our service
 
 
 
-yasya prasādād bhagavat-prasādo
-
-yasyāprasādān na gatiḥ kuto 'pi
-
-dhyāyaṁ stuvaṁs tasya yaśas tri-sandhyaṁ
-
-vande guroḥ śrī-caraṇāravindam **
+> yasya prasādād bhagavat-prasādo
+> yasyāprasādān na gatiḥ kuto 'pi
+> dhyāyaṁ stuvaṁs tasya yaśas tri-sandhyaṁ
+> vande guroḥ śrī-caraṇāravindam **
 
 
 
@@ -62,35 +56,23 @@ Once Lord Caitanya Mahāprabhu said, "You must at least have enough sense to tes
 
 
 
-imaṁ vivasvate yogaṁ
-
-proktavān aham avyayam
-
-vivasvān manave prāha
-
-manur ikṣvākave 'bravīt
+> imaṁ vivasvate yogaṁ
+> proktavān aham avyayam
+> vivasvān manave prāha
+> manur ikṣvākave 'bravīt
 
 [Bg. 4.1]
 
 
 
-evaṁ paramparā-prāptam
-
-imaṁ rājarṣayo viduḥ
-
-sa kāleneha mahatā
-
-yogo naṣṭaḥ parantapa
-
-
-
-sa evāyaṁ mayā te 'dya
-
-yogaḥ proktaḥ purātanaḥ
-
-bhakto 'si me sakhā ceti
-
-rahasyaṁ hy etad uttamam
+> evaṁ paramparā-prāptam
+> imaṁ rājarṣayo viduḥ
+> sa kāleneha mahatā
+> yogo naṣṭaḥ parantapa
+> sa evāyaṁ mayā te 'dya
+> yogaḥ proktaḥ purātanaḥ
+> bhakto 'si me sakhā ceti
+> rahasyaṁ hy etad uttamam
 
 
 
@@ -106,13 +88,10 @@ Arjuna says that he accepts all that Kṛṣṇa has said to him because Kṛṣ
 
 
 
-naṣṭo mohaḥ smṛtir labdhā
-
-tvat prasādān mayācyuta
-
-sthito 'smi gata-sandehaḥ
-
-kariṣye vacanaṁ tava
+> naṣṭo mohaḥ smṛtir labdhā
+> tvat prasādān mayācyuta
+> sthito 'smi gata-sandehaḥ
+> kariṣye vacanaṁ tava
 
 
 
@@ -124,9 +103,8 @@ As Arjuna, we should accept Kṛṣṇa as the Supreme Personality of Godhead an
 
 
 
-yat karoṣi yad aśnāsi
-
-yaj juhoṣi dadāsi yat
+> yat karoṣi yad aśnāsi
+> yaj juhoṣi dadāsi yat
 
 yat tapasyasi kaunteya
 
@@ -162,23 +140,14 @@ It is not that we have coined this term "Kṛṣṇa consciousness." Kṛṣṇa
 
 
 
-man-manā bhava mad-bhakto
-
-mad-yājī māṁ namaskuru
-
-mām evaiṣyasi satyaṁ te
-
-pratijāne priyo 'si me
-
-
-
-man-manā bhava mad-bhakto
-
-mad-yājī māṁ namaskuru
-
-mām evaiṣyasi yuktvaivam
-
-ātmānaṁ mat-parāyaṇaḥ
+> man-manā bhava mad-bhakto
+> mad-yājī māṁ namaskuru
+> mām evaiṣyasi satyaṁ te
+> pratijāne priyo 'si me
+> man-manā bhava mad-bhakto
+> mad-yājī māṁ namaskuru
+> mām evaiṣyasi yuktvaivam
+> ātmānaṁ mat-parāyaṇaḥ
 
 
 
@@ -194,13 +163,10 @@ When Kṛṣṇa consciousness is covered by any other consciousness, we experie
 
 
 
-mamaivāṁśo jīva-loke
-
-jīva-bhūtaḥ sanātanaḥ
-
-manaḥ-ṣaṣṭhānīndriyāṇi
-
-prakṛti-sthāni karṣati
+> mamaivāṁśo jīva-loke
+> jīva-bhūtaḥ sanātanaḥ
+> manaḥ-ṣaṣṭhānīndriyāṇi
+> prakṛti-sthāni karṣati
 
 
 

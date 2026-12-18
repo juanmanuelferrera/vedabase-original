@@ -14,13 +14,10 @@
 
 The impersonalists think of the Absolute Personality of Godhead in two different ways, as above mentioned. On the one hand they worship the Lord in His viśva-rūpa or all-pervading universal form, and on the other they think of the Lord's unmanifested, indescribable, subtle form. The theories of pantheism and monism are respectively applicable to these two conceptions of the Supreme as gross and subtle, but both of them are rejected by the learned pure devotees of the Lord because they are aware of the factual position. This is very clearly mentioned in the Eleventh Chapter of the Bhagavad-gītā, Arjuna's experience of the viśva-rūpa of the Supreme Lord Śrī Kṛṣṇa.
 
-adṛṣṭa-pūrvaṁ hṛṣito 'smi dṛṣṭvā
-
-bhayena ca pravyathitaṁ mano me
-
-tad eva me darśaya deva rūpaṁ
-
-prasīda deveśa jagannivāsa
+> adṛṣṭa-pūrvaṁ hṛṣito 'smi dṛṣṭvā
+> bhayena ca pravyathitaṁ mano me
+> tad eva me darśaya deva rūpaṁ
+> prasīda deveśa jagannivāsa
 
 (Bg. 11.45)
 

@@ -16,13 +16,10 @@ According to Śrīla Viśvanātha Cakravartī Ṭhākur, the breathing dead body
 
 Mahārāja Rahūgaṇa inquired from the great saint Jaḍbharata as to how he attained such a liberated stage of a paramahaṁsa, and in answer the great saint replied as follows:
 
-rahūgaṇaitat tapasā na yāti na
-
-cejyayā nirvapaṇād gṛhād vā
-
-na cchandasā naiva jalāgni-sūryair
-
-vinā mahat-pāda-rajo-'bhiṣekam
+> rahūgaṇaitat tapasā na yāti na
+> cejyayā nirvapaṇād gṛhād vā
+> na cchandasā naiva jalāgni-sūryair
+> vinā mahat-pāda-rajo-'bhiṣekam
 
 "O King Rahūgaṇa, the perfectional stage of devotional service or the paramahaṁsa stage of life cannot be attained without being blessed by the dust of the feet of great devotees. It is never attained by tapasya (austerity), the Vedic worshiping process, acceptance of renounced order of life, the discharge of the duties of household life, the chanting of the Vedic hymns, or the performance of penances in the hot sun, within cold water or before the blazing fire."
 

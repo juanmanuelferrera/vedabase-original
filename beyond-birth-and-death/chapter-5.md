@@ -18,13 +18,10 @@ The inhabitants of the Vaikuṇṭha planets in the spiritual sky are all libera
 
 
 
-na dhanaṁ na janaṁ na sundarīṁ
-
-kavitāṁ vā jagad-īśa kāmaye
-
-mama janmani janmanīśvare
-
-bhavatād bhaktir ahaitukī tvayi
+> na dhanaṁ na janaṁ na sundarīṁ
+> kavitāṁ vā jagad-īśa kāmaye
+> mama janmani janmanīśvare
+> bhavatād bhaktir ahaitukī tvayi
 
 
 
@@ -36,13 +33,10 @@ Although Śrī Kṛṣṇa indicates that He can be easily reached by one who is
 
 
 
-yatra kāle tv anāvṛttim
-
-āvṛttiṁ caiva yoginaḥ
-
-prayātā yānti taṁ kālaṁ
-
-vakṣyāmi bharatarṣabha
+> yatra kāle tv anāvṛttim
+> āvṛttiṁ caiva yoginaḥ
+> prayātā yānti taṁ kālaṁ
+> vakṣyāmi bharatarṣabha
 
 
 
@@ -50,13 +44,10 @@ vakṣyāmi bharatarṣabha
 
 
 
-agnir jyotir ahaḥ śuklaḥ
-
-ṣaṇ-māsā uttarāyaṇam
-
-tatra prayātā gacchanti
-
-brahma brahma-vido janāḥ
+> agnir jyotir ahaḥ śuklaḥ
+> ṣaṇ-māsā uttarāyaṇam
+> tatra prayātā gacchanti
+> brahma brahma-vido janāḥ
 
 
 
@@ -64,23 +55,14 @@ brahma brahma-vido janāḥ
 
 
 
-dhūmo rātris tathā kṛṣṇaḥ
-
-ṣaṇ-māsā dakṣiṇāyanam
-
-tatra cāndramasaṁ jyotir
-
-yogī prāpya nivartate
-
-
-
-śukla-kṛṣṇe gatī hy ete
-
-jagataḥ śāśvate mate
-
-ekayā yāty anāvṛttim
-
-anyayāvartate punaḥ
+> dhūmo rātris tathā kṛṣṇaḥ
+> ṣaṇ-māsā dakṣiṇāyanam
+> tatra cāndramasaṁ jyotir
+> yogī prāpya nivartate
+> śukla-kṛṣṇe gatī hy ete
+> jagataḥ śāśvate mate
+> ekayā yāty anāvṛttim
+> anyayāvartate punaḥ
 
 
 
@@ -92,13 +74,10 @@ This is all by chance. We do not know when we are going to die, and we may die a
 
 
 
-naite sṛtī pārtha jānan
-
-yogī muhyati kaścana
-
-tasmāt sarveṣu kāleṣu
-
-yoga-yukto bhavārjuna
+> naite sṛtī pārtha jānan
+> yogī muhyati kaścana
+> tasmāt sarveṣu kāleṣu
+> yoga-yukto bhavārjuna
 
 
 
@@ -110,23 +89,14 @@ It has already been ascertained that at the time of death, if one can think of K
 
 
 
-anta-kāle ca mām eva
-
-smaran muktvā kalevaram
-
-yaḥ prayāti sa mad-bhāvaṁ
-
-yāti nāsty atra saṁśayaḥ
-
-
-
-abhyāsa-yoga-yuktena
-
-cetasā nānya-gāminā
-
-paramaṁ puruṣaṁ divyaṁ
-
-yāti pārthānucintayan
+> anta-kāle ca mām eva
+> smaran muktvā kalevaram
+> yaḥ prayāti sa mad-bhāvaṁ
+> yāti nāsty atra saṁśayaḥ
+> abhyāsa-yoga-yuktena
+> cetasā nānya-gāminā
+> paramaṁ puruṣaṁ divyaṁ
+> yāti pārthānucintayan
 
 
 
@@ -134,13 +104,10 @@ yāti pārthānucintayan
 
 
 
-nāmnām akāri bahudhā nija-sarva-śaktis
-
-tatrārpitā niyamitaḥ smaraṇe na kālaḥ
-
-etādṛśī tava kṛpā bhagavan mamāpi
-
-durdaivam īdṛśam ihājani nānurāgaḥ
+> nāmnām akāri bahudhā nija-sarva-śaktis
+> tatrārpitā niyamitaḥ smaraṇe na kālaḥ
+> etādṛśī tava kṛpā bhagavan mamāpi
+> durdaivam īdṛśam ihājani nānurāgaḥ
 
 
 
@@ -152,13 +119,10 @@ Merely by chanting we can have all the advantages of personal association with K
 
 
 
-vedeṣu yajñeṣu tapaḥsu caiva
-
-dāneṣu yat puṇya-phalaṁ pradiṣṭam
-
-atyeti tat sarvam idaṁ viditvā
-
-yogī paraṁ sthānam upaiti cādyam
+> vedeṣu yajñeṣu tapaḥsu caiva
+> dāneṣu yat puṇya-phalaṁ pradiṣṭam
+> atyeti tat sarvam idaṁ viditvā
+> yogī paraṁ sthānam upaiti cādyam
 
 
 

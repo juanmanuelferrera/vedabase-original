@@ -14,13 +14,10 @@
 
 In this way the capital is described. In the capital there are assembly houses and many squares, many street crossings, avenues and streets, many gambling places, markets and places of rest, all decorated with flags and festoons. The squares are surrounded with railings and are devoid of trees. The heart of the body can be compared to the assembly house, for the living entity is within the heart along with the Paramātmā, as stated in Bhagavad-gītā:
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas am I to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 

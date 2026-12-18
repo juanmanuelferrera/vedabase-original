@@ -26,8 +26,7 @@ māṁ ca yo 'vyabhicāreṇa
 
 bhakti-yogena sevate
 
-sa guṇān samatītyai 'tan
-
-brahma-bhūyāya kalpate
+> sa guṇān samatītyai 'tan
+> brahma-bhūyāya kalpate
 
 Even in the nonliberated stage, a living entity can be directly engaged in the transcendental loving service of the Personality of Godhead Lord Kṛṣṇa or His plenary expansions Rāma, Narasiṁha, etc. Thus, with the proportionate improvement of such transcendental devotional service, the devotee makes definite progress in the matter of brahma-gati, or ātma-gati, and ultimately attains kapilasya gati, or the abode of the Lord, without difficulty. The antiseptic potency of devotional service to the Lord is so great that it can neutralize the material infection even in the present life of a devotee. A devotee does not need to wait for his next birth for complete liberation.

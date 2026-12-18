@@ -20,9 +20,8 @@ sarvendriya-guṇābhāsaṁ
 
 sarvendriya-vivarjitam
 
-asaktaṁ sarva-bhṛc caiva
-
-nirguṇam guṇa-bhoktṛ ca
+> asaktaṁ sarva-bhṛc caiva
+> nirguṇam guṇa-bhoktṛ ca
 
 "The Supersoul is the original source of all senses, yet He is without senses. He is unattached, although He is the maintainer of all living beings. He transcends the modes of nature, and at the same time He is the master of all modes of material nature." (Bg. 13.15)
 

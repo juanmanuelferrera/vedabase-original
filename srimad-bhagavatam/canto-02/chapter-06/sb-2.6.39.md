@@ -14,9 +14,8 @@
 
 The creation is nondifferent from the Lord, and still He is not in the creation. This is explained in the Bhagavad-gītā as follows:
 
-mayā tatam idaṁ sarvaṁ jagad avyakta-mūrtinā
-
-mat-sthāni sarva-bhūtāni na cāhaṁ teṣv avasthitaḥ
+> mayā tatam idaṁ sarvaṁ jagad avyakta-mūrtinā
+> mat-sthāni sarva-bhūtāni na cāhaṁ teṣv avasthitaḥ
 
 (Bg. 9.4)
 
@@ -24,19 +23,16 @@ The impersonal conception of the Absolute Truth is also a form of the Lord calle
 
 The original personality of Godhead (ādyaḥ) Govinda expands Himself as the Mahā-Viṣṇu incarnation and rests in the Causal Ocean which He Himself creates. The Brahma-saṁhitā confirms this as follows:
 
-yaḥ kāraṇārṇava-jale bhajati sma yoganidrām ananta-jagad-aṇḍa-sa-romakūpaḥ
-
-ādhāra-śaktim avalambya parāṁ sva-mūrtim
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> yaḥ kāraṇārṇava-jale bhajati sma yoganidrām ananta-jagad-aṇḍa-sa-romakūpaḥ
+> ādhāra-śaktim avalambya parāṁ sva-mūrtim
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 Lord Brahmājī says in his Brahma-saṁhitā, "I worship the primeval Lord Govinda, who lies down in the Causal Ocean in His plenary portion as Mahā-Viṣṇu, with all the universes generating from the pores of hair on His transcendental body, and who accepts the mystic slumber of eternity."
 
 So this Mahā-Viṣṇu is the first incarnation in the creation, and from Him all the universes generate and all material manifestations are produced, one after another. The Causal Ocean is created by the Lord as the mahat-tattva, as a cloud in the spiritual sky, and is a part of His different manifestations only. The spiritual sky is an expansion of His personal rays, and He is the mahat-tattva cloud also. He lies down and generates the universes by His breathing, and again, by entering into each universe as Garbhodakaśāyī Viṣṇu, He creates Brahmā, Śiva and many other demigods for maintenance of the universe and again absorbs the whole thing into His person, as is confirmed in the Bhagavad-gītā:
 
-sarva-bhūtāni kaunteya prakṛtiṁ vānti māmikām
-
-kalpakṣaye punas tāni kalpādau visṛjāmy aham
+> sarva-bhūtāni kaunteya prakṛtiṁ vānti māmikām
+> kalpakṣaye punas tāni kalpādau visṛjāmy aham
 
 (Bg. 9.7)
 

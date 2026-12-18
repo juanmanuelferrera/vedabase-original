@@ -16,9 +16,8 @@ So there are innumerable living entities, one dependent on the other in the rela
 
 The individual living entity or the jīva is always dependent on the Supersoul Paramātmā because the individual soul forgets his spiritual identity whereas the Supersoul Paramātmā does not forget His transcendental position. In the Bhagavad-gītā these separate positions of the jīva-ātmā and the paramātmā are specifically mentioned. In the Fourth Chapter, Arjuna, the jīva soul, is represented as forgetful of his many, many previous births, but the Lord, the Supersoul, is not forgetful. The Lord even remembers when He taught the Bhagavad-gītā to the sun-god some billions of years before. The Lord can remember such millions and billions of years, as is stated in the Bhagavad-gītā as follows:
 
-vedāhaṁ samatītāni vartamānāni cārjuna
-
-bhaviṣyāṇi ca bhūtāni māṁ tu veda na kaścana
+> vedāhaṁ samatītāni vartamānāni cārjuna
+> bhaviṣyāṇi ca bhūtāni māṁ tu veda na kaścana
 
 The Lord in His eternal blissful body of knowledge is fully aware of all that happened in the past, and that which is going on at the present as well as what will happen in the future. And in spite of His becoming the shelter of both the Paramātmā and Brahman, persons with a poor fund of knowledge are unable to understand Him as He is.
 

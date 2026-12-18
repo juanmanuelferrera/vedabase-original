@@ -14,13 +14,10 @@
 
 Even Brahmā, the creator of the universe, admits that he is not the actual creator but is simply inspired by the Lord Nārāyaṇa and therefore creates under His superintendence those things which are already created by Him, the Supersoul of all living entities. Two identities of soul, the Supersoul and the individual soul, are admitted to be in the living entity, even by the greatest authority of the universe. The Supersoul is the Supreme Lord, the Personality of Godhead, whereas the individual soul is the eternal servitor of the Lord. The Lord inspires the individual soul to create what is already created by the Lord, and by the good will of the Lord a discoverer of something in the world is accredited as the discoverer. It is said that Columbus discovered the Western hemisphere, but actually the tract of land was not created by Columbus. The vast tract of land was already there by the omnipotency of the Supreme Lord, and Columbus, by dint of his past service unto the Lord, was blessed with the credit of discovering America. Similarly, no one can create anything without the sanction of the Lord, since everyone sees according to his ability. This ability is also awarded by the Lord according to one's willingness to render service unto the Lord. One must therefore be voluntarily willing to render service unto the Lord, and thus the Lord will empower the doer in proportion to his surrender unto the lotus feet of the Lord. Lord Brahmā is a great devotee of the Lord; therefore he has been empowered or inspired by the Lord to create a universe like the one manifested before us. The Lord also inspired Arjuna to fight in the field of Kurukṣetra as follows:
 
-tasmāt tvam uttiṣṭha yaśo labhasva
-
-jitvā śatrūn bhuṅkṣva rājyaṁ samṛddham
-
-mayaivaite nihatāḥ pūrvam eva
-
-nimitta-mātraṁ bhava savyasācin
+> tasmāt tvam uttiṣṭha yaśo labhasva
+> jitvā śatrūn bhuṅkṣva rājyaṁ samṛddham
+> mayaivaite nihatāḥ pūrvam eva
+> nimitta-mātraṁ bhava savyasācin
 
 (Bg. 11.33)
 

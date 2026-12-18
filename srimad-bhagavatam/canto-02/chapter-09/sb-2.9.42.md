@@ -14,9 +14,8 @@
 
 Lord Brahmā, being the creator of all living beings in the universe, is originally the father of several well-known sons, like Dakṣa, the Sanakas, and Nārada. In three departments of human knowledge, namely fruitive work (karma-kāṇḍa), transcendental knowledge (jñāna-kāṇḍa), and devotional service (upāsanā-kāṇḍa), disseminated by the Vedas, Devarṣi Nārada inherited from his father Brahmā devotional service, whereas the Dakṣas inherited from their father fruitive work, and Sanaka, Sanātana, etc., inherited from their father information about jñāna-kāṇḍa, or transcendental knowledge. But out of them all, Nārada is described here as the most beloved son of Brahmā because of good behavior, obedience, meekness and readiness to render service unto the father. And Nārada is famous as the greatest of all sages because of his being the greatest of all devotees. Nārada is the spiritual master of many famous devotees of the Lord. He is spiritual master of Prahlāda, Dhruva and Vyāsa, down to the forest animal hunter Kirāṭa. His only business is to turn everyone to the transcendental loving service of the Lord, Therefore all these features of Nārada make him the dearmost son of his father, and all this is due to Nārada's being a first-class devotee of the Lord. The devotees are always anxious to know more and more about the Supreme Lord, the master of all energies. As is confirmed in the Bhagavad-gītā:
 
-mac-cittā mad-gata-prāṇā bodhayantaḥ parasparam
-
-kathayantaś ca māṁ nityaṁ tuṣyanti ca ramanti ca
+> mac-cittā mad-gata-prāṇā bodhayantaḥ parasparam
+> kathayantaś ca māṁ nityaṁ tuṣyanti ca ramanti ca
 
 (Bg. 10.9)
 

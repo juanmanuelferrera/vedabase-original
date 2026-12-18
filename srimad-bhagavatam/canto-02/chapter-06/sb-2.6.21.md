@@ -14,9 +14,8 @@
 
 The word viśvam is significant in this verse. One who travels perfectly in every field of activity is called the puruṣaḥ or kṣetrajña. These two terms, kṣetrajña and puruṣa, are equally applicable to both the individual self and the Supreme Self, the Lord. In the Bhagavad-gītā the matter is explained as follows:
 
-kṣetrajñaṁ cāpi māṁ viddhi sarva-kṣetreṣu bhārata
-
-kṣetra-kṣetrajñayor jñānaṁ yat taj jñānaṁ mataṁ mama
+> kṣetrajñaṁ cāpi māṁ viddhi sarva-kṣetreṣu bhārata
+> kṣetra-kṣetrajñayor jñānaṁ yat taj jñānaṁ mataṁ mama
 
 (Bg. 13.3)
 

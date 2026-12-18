@@ -25,13 +25,10 @@ The word bṛhac-chravāḥ is also significant. The word śravaḥ means fame. 
 
 The living entity is sanātana, eternal. Because he cannot be killed by any weapon, burnt into ashes by fire, soaked or moistened by water, nor dried up by air, he is considered to be immune to material reactions. Although he is changing bodies, he is not affected by the material conditions. He is placed under the material conditions, and he acts according to the directions of his friend, the Supersoul. As stated in Bhagavad-gītā:
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas am I to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 

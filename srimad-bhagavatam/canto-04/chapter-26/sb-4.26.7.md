@@ -14,13 +14,10 @@
 
 Just as a government may issue trade licenses in order for its citizens to act in a certain way, the Vedas contain injunctions that restrain and regulate all of our fruitive activities. All living entities have come into this material world to enjoy themselves. Consequently, the Vedas are given to regulate sense enjoyment. One who enjoys his senses under the Vedic regulative principles does not become entangled in the actions and reactions of his activities. As stated in Bhagavad-gītā:
 
-yajñārthāt karmaṇo 'nyatra
-
-loko 'yaṁ karma-bandhanaḥ
-
-tad-arthaṁ karma kaunteya
-
-mukta-saṅgaḥ samācara
+> yajñārthāt karmaṇo 'nyatra
+> loko 'yaṁ karma-bandhanaḥ
+> tad-arthaṁ karma kaunteya
+> mukta-saṅgaḥ samācara
 
 "Work done as a sacrifice for Viṣṇu has to be performed, otherwise work binds one to this material world. Therefore, O son of Kuntī, perform your prescribed duties for His satisfaction, and in that way you will always remain unattached and free from bondage." (Bg. 3.9)
 

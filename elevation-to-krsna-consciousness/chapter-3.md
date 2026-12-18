@@ -5,15 +5,11 @@ Toward a Peaceful Society
 
 
 
-śrī bhagavan uvāca
-
-idaṁ śarīraṁ kaunteya
-
-kṣetram ity abhidhīyate
-
-etad yo vetti taṁ prāhuḥ
-
-kṣetrajña iti tad-vidaḥ
+> śrī bhagavan uvāca
+> idaṁ śarīraṁ kaunteya
+> kṣetram ity abhidhīyate
+> etad yo vetti taṁ prāhuḥ
+> kṣetrajña iti tad-vidaḥ
 
 
 
@@ -25,13 +21,10 @@ The Supreme Personality of Godhead, Kṛṣṇa, is instructing Arjuna about the
 
 
 
-sarva-yoniṣu kaunteya
-
-mūrtayaḥ sam bhavanti yāḥ
-
-tāsāṁ brahma mahad yonir
-
-ahaṁ bīja-pradaḥ pitā
+> sarva-yoniṣu kaunteya
+> mūrtayaḥ sam bhavanti yāḥ
+> tāsāṁ brahma mahad yonir
+> ahaṁ bīja-pradaḥ pitā
 
 
 
@@ -47,13 +40,10 @@ This Kṛṣṇa consciousness is especially meant for understanding the positio
 
 
 
-kṣetrajñaṁ cāpi māṁ viddhi
-
-sarva-kṣetreṣu bhārata
-
-kṣetra-kṣetrajñayor jñānaṁ
-
-yat taj jñānaṁ mataṁ mama
+> kṣetrajñaṁ cāpi māṁ viddhi
+> sarva-kṣetreṣu bhārata
+> kṣetra-kṣetrajñayor jñānaṁ
+> yat taj jñānaṁ mataṁ mama
 
 
 
@@ -85,13 +75,10 @@ Society cannot be peaceful unless there are four divisions of human beings funct
 
 
 
-cātur-varṇyaṁ mayā sṛṣṭaṁ
-
-guṇa-karma-vibhāgaśaḥ
-
-tasya kartāram api māṁ
-
-viddhy akartāram avyayam
+> cātur-varṇyaṁ mayā sṛṣṭaṁ
+> guṇa-karma-vibhāgaśaḥ
+> tasya kartāram api māṁ
+> viddhy akartāram avyayam
 
 
 
@@ -107,9 +94,8 @@ māṁ ca yo 'vyabhicāreṇa
 
 bhakti-yogena sevate
 
-sa guṇān samatītyaitān
-
-brahma-bhūyāya kalpate
+> sa guṇān samatītyaitān
+> brahma-bhūyāya kalpate
 
 
 
@@ -137,13 +123,10 @@ Thus Kṛṣṇa consciousness is the utmost necessity for all divisions of soci
 
 
 
-man-manā bhava mad-bhakto
-
-mad-yājī māṁ namaskuru
-
-mām evaiṣyasi satyaṁ te
-
-pratijāne priyo 'si me
+> man-manā bhava mad-bhakto
+> mad-yājī māṁ namaskuru
+> mām evaiṣyasi satyaṁ te
+> pratijāne priyo 'si me
 
 [Bg. 18.65]
 

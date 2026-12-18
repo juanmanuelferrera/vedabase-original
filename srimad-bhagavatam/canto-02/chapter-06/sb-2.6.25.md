@@ -14,6 +14,5 @@
 
 To perform a sacrifice successfully, at least four expert priests are needed: one who can offer (hotā), one who can chant (udgātā), one who can kindle the sacrificial fire (brahmā) without the aid of separate fire, and one who can chant the hymns. Such sacrifices were conducted from the birth of Brahmā, the first living creature, and were carried on till the reign of Mahārāja Yudhiṣṭhira. But such expert brāhmaṇa priests are very rare in this age of corruption and quarrel, and therefore in the present age only the yajña of chanting the holy name of the Lord is recommended. The scriptures enjoin:
 
-harer nāma harer nāma harer nāmaiva kevalam
-
-kalau nāsty eva nāsty eva nāsty eva gatir anyathā.
+> harer nāma harer nāma harer nāmaiva kevalam
+> kalau nāsty eva nāsty eva nāsty eva gatir anyathā.

@@ -28,13 +28,10 @@
 
 According to the foolish Darwinian theory of the anthropologists, it is said that 40,000 years ago Homo sapiens had not appeared on this planet because the process of evolution had not reached that point. However, the Vedic histories—the Purāṇas and Mahābhārata—relate human histories that extend millions and millions of years into the past. In the beginning of creation, there was a very intelligent personality, Lord Brahmā, and from him emanated all the Manus, and the brahmacārīs like Sanaka and Sanātana, as well as Lord Śiva, the great sages and Nārada. All these personalities underwent great austerities and penances and thus became authorities in Vedic knowledge. Perfect knowledge for human beings, as well as all living entities, is contained in the Vedas. All the above-mentioned great personalities are not only powerful—being cognizant of past, present and future—but are also devotees. Still, in spite of their great education in knowledge, and despite their meeting the Supreme Personality of Godhead, Lord Viṣṇu, they cannot actually understand the perfection of the living entity's relationship with Lord Viṣṇu. This means that these personalities are still limited as far as their knowledge of the unlimited is concerned. The conclusion is that simply by advancing one's knowledge, one cannot be accepted as an expert in understanding the Supreme Personality of Godhead. The Supreme Personality of Godhead can be understood not by advanced knowledge, but by pure devotional service, as confirmed in Bhagavad-gītā:
 
-bhaktyā mām abhijānāti
-
-yāvān yaś cāsmi tattvataḥ
-
-tato māṁ tattvato jñātvā
-
-viśate tad-anantaram
+> bhaktyā mām abhijānāti
+> yāvān yaś cāsmi tattvataḥ
+> tato māṁ tattvato jñātvā
+> viśate tad-anantaram
 
 "One can understand the Supreme Personality as He is only by devotional service. And when one is in full consciousness of the Supreme Lord by such devotion, he can enter into the kingdom of God." (Bg. 18.55)
 

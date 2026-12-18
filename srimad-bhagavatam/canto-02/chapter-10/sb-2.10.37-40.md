@@ -35,9 +35,8 @@
 
 The varieties of living entities are mentioned in this list, and, with no exception from the highest topmost planet down to the lowest planet of the universe, all of them in different species of life are created by the Almighty Father Viṣṇu, and therefore no one is independent of the Supreme Personality of Godhead. In the Bhagavad-gītā the Lord therefore claims all living entities as His offsprings in the following verse:
 
-sarva-yoniṣu kaunteya mūrtayaḥ sambhavanti yāḥ
-
-tāsāṁ brahma mahad yonir ahaṁ bīja-pradaḥ pitā
+> sarva-yoniṣu kaunteya mūrtayaḥ sambhavanti yāḥ
+> tāsāṁ brahma mahad yonir ahaṁ bīja-pradaḥ pitā
 
 (Bg. 14.4)
 

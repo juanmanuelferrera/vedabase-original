@@ -18,9 +18,8 @@ In the spiritual sky His opulence is immeasurable. The Lord resides in all the s
 
 This mad-dhāma or sva-dhāma is described in the Bhagavad-gītā as follows:
 
-na tad bhāsayate sūryo na śaśāṅko na pāvakaḥ
-
-yad gatvā na nivartante tad dhāma paramaṁ mama
+> na tad bhāsayate sūryo na śaśāṅko na pāvakaḥ
+> yad gatvā na nivartante tad dhāma paramaṁ mama
 
 (Bg. 15.6)
 
@@ -28,20 +27,16 @@ The Lord's sva-dhāma does not require any sunlight or moonlight or electricity 
 
 The Vaikuṇṭha planets and the Goloka Vṛndāvana planet are all self-illuminating, and the rays are scattered by those sva-dhāma of the Lord which constitute the existence of the brahmajyoti. It is further confirmed in the Vedas like the Muṇḍaka, Kaṭha and Śvetāśvatara Upaniṣads:
 
-na tatra sūryo bhāti na candratārakaṁ
-
-nemā vidyuto bhānti kuto ayam agniḥ
-
-tam eva bhāntam anubhāti sarvam
-
-tasya bhāsā sarvam idaṁ vibhāti
+> na tatra sūryo bhāti na candratārakaṁ
+> nemā vidyuto bhānti kuto ayam agniḥ
+> tam eva bhāntam anubhāti sarvam
+> tasya bhāsā sarvam idaṁ vibhāti
 
 In the sva-dhāma of the Lord there is no need of sun, moon, or stars for illumination. Nor is there need of electricity, so what to speak of ignited lamps? On the other hand, it is because of those planets being self-illuminating that all effulgence has become possible, and whatever there is that is dazzling is due to the reflection of that sva-dhāma.
 
 One who is dazzled by the effulgence of the impersonal brahmajyoti cannot know the personal transcendence; therefore in the Īśopaniṣad it is prayed that the Lord shift His dazzling effulgence so that the devotee can see the real reality. It is spoken thus:
 
-hiraṇmayena pātreṇa satyasyāpihitaṁ mukham
-
-tat tvaṁ pūṣann apāvṛṇu satya-dharmāya dṛṣṭaye
+> hiraṇmayena pātreṇa satyasyāpihitaṁ mukham
+> tat tvaṁ pūṣann apāvṛṇu satya-dharmāya dṛṣṭaye
 
 "O Lord, You are the maintainer of everything both material and spiritual, and everything flourishes by Your mercy. Your devotional service, or bhakti-yoga, is the actual principle of religion, satya-dharma, and I am engaged in that service. So kindly protect me by showing Your real face. Please, therefore, remove the veil of Your brahmajyoti rays so that I can see Your form of eternal bliss and knowledge."

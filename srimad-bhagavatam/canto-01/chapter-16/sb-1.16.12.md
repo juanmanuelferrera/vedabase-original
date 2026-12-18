@@ -24,13 +24,10 @@ Bhāratavarṣa: This part of the world is also one of the nine varṣas of the 
 
 Uttarān: According to Śrīdhara Svāmī these parts of the world are called Ilāvartavarṣa, or the Mediterranean countries of Europe. The description of the Ilāvrtavarṣa is given in the Mahābhārata (Sabhā 28.6-7) as follows:
 
-nagaraś ca vanaṁ ca vā nadīś ca vimalodakaḥ
-
-puruṣān deva-kalpāṁś ca priya-darśanaḥ
-
-adṛṣṭa-pūrvan śubhagan sa dadarśa dhanañjayaḥ
-
-sadānām ca śubhrāṇi nārīś ca apsarāsam-nibha
+> nagaraś ca vanaṁ ca vā nadīś ca vimalodakaḥ
+> puruṣān deva-kalpāṁś ca priya-darśanaḥ
+> adṛṣṭa-pūrvan śubhagan sa dadarśa dhanañjayaḥ
+> sadānām ca śubhrāṇi nārīś ca apsarāsam-nibha
 
 It is twice mentioned here that the women are beautiful, and some of them are equal to the apsaras or heavenly women. Therefore the countries mentioned are round about the Mediterranean coast.
 

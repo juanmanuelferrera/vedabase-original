@@ -14,13 +14,10 @@
 
 In the Bhagavad-gītā the creation and annihilation of the material world are stated as follows:
 
-sarva-bhūtāni kaunteya prakṛtiṁ yānti māmikām
-
-kalpakṣaye punas tāni kalpādau visṛjāmy aham
-
-prakṛtiṁ svām avaṣṭabhya visṛjāmi punaḥ punaḥ
-
-bhūta-grāmam imaṁ kṛtsnam avaśaṁ prakṛter vaśāt.
+> sarva-bhūtāni kaunteya prakṛtiṁ yānti māmikām
+> kalpakṣaye punas tāni kalpādau visṛjāmy aham
+> prakṛtiṁ svām avaṣṭabhya visṛjāmi punaḥ punaḥ
+> bhūta-grāmam imaṁ kṛtsnam avaśaṁ prakṛter vaśāt.
 
 (Bg. 9.7-8)
 

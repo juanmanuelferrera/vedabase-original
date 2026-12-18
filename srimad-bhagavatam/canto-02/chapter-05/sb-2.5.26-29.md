@@ -35,9 +35,8 @@
 
 The whole process of creation is an act of gradual evolution and development from one element to another, reaching up to the variegatedness of the earth as so many trees, plants, mountains, rivers, reptiles, birds, animals and varieties of human beings. The quality of sense perception is also evolutionary, namely generated from sound, then touch, and from touch to form. Taste and odor are also generated along with the gradual development of sky, air, fire, water and earth. They are all mutually the cause and effect of one another, but the original cause is the Lord Himself in plenary portion, as Mahā-Viṣṇu lying in the causal water of the mahattattva. As such, Lord Kṛṣṇa is described in the Brahma-saṁhitā as the cause of all causes, and this is confirmed in the Bhagavad-gītā as follows:
 
-ahaṁ sarvasya prabhavo mattaḥ sarvaṁ pravartate
-
-iti matvā bhajante māṁ budhā bhāva-samanvitāḥ.
+> ahaṁ sarvasya prabhavo mattaḥ sarvaṁ pravartate
+> iti matvā bhajante māṁ budhā bhāva-samanvitāḥ.
 
 (Bg. 10.8)
 

@@ -13,13 +13,10 @@ At the time of death we have to finish that process of perfection. During our li
 
 
 
-prayāṇa-kāle manasācalena
-
-bhaktyā yukto yoga-balena caiva
-
-bhruvor madhye prāṇam āveśya samyak
-
-sa taṁ paraṁ puruṣam upaiti divyam
+> prayāṇa-kāle manasācalena
+> bhaktyā yukto yoga-balena caiva
+> bhruvor madhye prāṇam āveśya samyak
+> sa taṁ paraṁ puruṣam upaiti divyam
 
 
 
@@ -35,9 +32,8 @@ yaṁ yaṁ vāpi smaran bhāvaṁ
 
 tyajaty ante kalevaram
 
-taṁ tam evaiti kaunteya
-
-sadā tad-bhāva-bhāvitaḥ
+> taṁ tam evaiti kaunteya
+> sadā tad-bhāva-bhāvitaḥ
 
 
 
@@ -49,23 +45,14 @@ There is a Bengali proverb that says that whatever one does for perfection will 
 
 
 
-yad akṣaraṁ veda-vido vadanti
-
-viśanti yad yatayo vīta-rāgāḥ
-
-yad icchanto brahmacaryaṁ caranti
-
-tat te padaṁ saṅgraheṇa pravakṣye
-
-
-
-sarva-dvārāṇi saṁyamya
-
-mano hṛdi nirudhya ca
-
-mūrdhny ādhāyātmanaḥ prāṇam
-
-āsthito yoga-dhāraṇām
+> yad akṣaraṁ veda-vido vadanti
+> viśanti yad yatayo vīta-rāgāḥ
+> yad icchanto brahmacaryaṁ caranti
+> tat te padaṁ saṅgraheṇa pravakṣye
+> sarva-dvārāṇi saṁyamya
+> mano hṛdi nirudhya ca
+> mūrdhny ādhāyātmanaḥ prāṇam
+> āsthito yoga-dhāraṇām
 
 
 
@@ -77,13 +64,10 @@ In the yoga system this process is called pratyāhāra, which means "just the op
 
 
 
-oṁ ity ekākṣaraṁ brahma
-
-vyāharan mām anusmaran
-
-yaḥ prayāti tyajan dehaṁ
-
-sa yāti paramāṁ gatim
+> oṁ ity ekākṣaraṁ brahma
+> vyāharan mām anusmaran
+> yaḥ prayāti tyajan dehaṁ
+> sa yāti paramāṁ gatim
 
 
 
@@ -103,13 +87,10 @@ If one tries to enter higher planets by mechanical means, instant death is assur
 
 
 
-na jāyate mriyate vā kadācin
-
-nāyaṁ bhūtvā bhavitā vā na bhūyaḥ
-
-ajo nityaḥ śāśvato 'yaṁ purāṇo
-
-na hanyate hanyamāne śarīre
+> na jāyate mriyate vā kadācin
+> nāyaṁ bhūtvā bhavitā vā na bhūyaḥ
+> ajo nityaḥ śāśvato 'yaṁ purāṇo
+> na hanyate hanyamāne śarīre
 
 
 
@@ -129,13 +110,10 @@ Oṁ ity ekākṣaraṁ brahma: at the point of death the yogī can pronounce o�
 
 
 
-ananya-cetāḥ satataṁ
-
-yo māṁ smarati nityaśaḥ
-
-tasyāhaṁ sulabhaḥ pārtha
-
-nitya-yuktasya yoginaḥ
+> ananya-cetāḥ satataṁ
+> yo māṁ smarati nityaśaḥ
+> tasyāhaṁ sulabhaḥ pārtha
+> nitya-yuktasya yoginaḥ
 
 
 
@@ -159,13 +137,10 @@ It is of utmost importance, therefore, that we know the nature of our constituti
 
 
 
-cintāmaṇi-prakara-sadmasu kalpa-vṛkṣa-
-
-lakṣāvṛteṣu surabhīr abhipālayantam
-
-lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> cintāmaṇi-prakara-sadmasu kalpa-vṛkṣa-
+> lakṣāvṛteṣu surabhīr abhipālayantam
+> lakṣmī-sahasra-śata-sambhrama-sevyamānaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 

@@ -16,8 +16,7 @@ The five elements, namely sky, air, fire, water, and earth, are all but differen
 
 It is said that first the tanmātrā sound is created and then the sky, and in this verse it is confirmed that actually it is so, but sound is the subtle form of the sky, and the distinction is like that between the seer and the seen. The sound is the representation of the actual object, as the sound produced speaking of the object gives an idea of the description of the object. Therefore sound is the subtle characteristic of the object. Similarly, sound representation of the Lord, in terms of His characteristics, is the complete form of the Lord, as was seen by Vasudeva and Mahārāja Daśaratha, the fathers of Lord Kṛṣṇa and Lord Rāma. The sound representation of the Lord is nondifferent from the Lord Himself because the Lord and His representation in sound are absolute knowledge. Lord Caitanya has instructed us that in the holy name of the Lord, as sound representation of the Lord, all the potencies of the Lord are invested, and thus one can immediately enjoy the association of the Lord by the pure vibration of the sound representation of His holy name, and the concept of the Lord is immediately manifested before the pure devotee. A pure devotee, therefore, is not aloof from the Lord even for a moment. The holy name of the Lord, as it is recommended in the śāstras,
 
-Hare Kṛṣṇa, Hare Kṛṣṇa, Kṛṣṇa Kṛṣṇa, Hare Hare
-
-Hare Rāma, Hare Rāma, Rāma Rāma, Hare Hare,
+> Hare Kṛṣṇa, Hare Kṛṣṇa, Kṛṣṇa Kṛṣṇa, Hare Hare
+> Hare Rāma, Hare Rāma, Rāma Rāma, Hare Hare,
 
 may therefore be constantly chanted by the aspiring devotee in order to be constantly in touch with the Supreme Lord. One who is thus able to associate with the Lord is sure to be delivered from the darkness of the created world, a product of false ego (tamaso mā jyotir gamaya).

@@ -14,13 +14,10 @@
 
 As stated in Caitanya-caritāmṛta, kṛṣṇa—sūrya-sama; māyā haya andhakāra/ yāhāṅ kṛṣṇa, tāhāṅ nāhi māyāra adhikāra (Cc. Madhya 22.31). The Lord is just like the effulgent sun. Consequently whenever the Supreme Personality of Godhead is present, there cannot be darkness or ignorance. Actually this dark universe is illuminated by the sun, but the sun and moon simply reflect the bodily effulgence of the Supreme Lord. In Bhagavad-gītā the Lord says:
 
-yad āditya-gataṁ tejo
-
-jagad bhāsayate 'khilam
-
-yac candramasi yac cāgnau
-
-tat tejo viddhi māmakam
+> yad āditya-gataṁ tejo
+> jagad bhāsayate 'khilam
+> yac candramasi yac cāgnau
+> tat tejo viddhi māmakam
 
 "The splendor of the sun, which dissipates the darkness of this whole world, comes from Me. And the splendor of the moon and the splendor of fire are also from Me." (Bg. 15.12)
 

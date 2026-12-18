@@ -14,9 +14,8 @@
 
 Whenever there is need of material creation, the transcendental Personality of Godhead accepts forms in the material world for creation, maintenance and destruction, and one should be intelligent enough to know His activities in truth without being biased to conclude that He descends in the material world by accepting a form created by material nature. Any form accepted from the material nature has its affection to everything done in the material world. A conditioned soul who accepts the material form for undergoing a certain term of material activities is subjected to the laws of matter. But here in this verse it is clearly stated that the forms and activities of the Lord, although they appear to be the same as those of another conditioned soul, are supernatural and impossible for the conditioned soul. He, the Supreme Personality of Godhead, is always unaffected by such activities. In the Bhagavad-gītā. the Lord says:
 
-na māṁ karmāṇi limpanti na me karma-phale spṛhā
-
-iti māṁ yo 'bhijānāti karmabhir na sa baddhyati
+> na māṁ karmāṇi limpanti na me karma-phale spṛhā
+> iti māṁ yo 'bhijānāti karmabhir na sa baddhyati
 
 (Bg. 4.14)
 

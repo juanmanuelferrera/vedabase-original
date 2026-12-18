@@ -16,13 +16,10 @@
 
 In the beginning, Maitreya Ṛṣi narrated the activities of the sons of Prācīnabarhi. These sons went beside a great lake, which was like an ocean, and, fortunately finding Lord Śiva, they learned how to satisfy the Supreme Personality of Godhead by chanting the songs composed by Lord Śiva. Now their father's attachment for fruitive activities was disapproved by Nārada, who therefore kindly instructed Prācīnabarhi by telling him the allegorical story of Purañjana. Now Vidura again wanted to hear about his sons, and he was especially inquisitive to know what they achieved by satisfying the Supreme Personality of Godhead. Here the words siddhim āpuḥ, or "achieved perfection," are very important. Lord Kṛṣṇa says in Bhagavad-gītā:
 
-manuṣyāṇāṁ sahasreṣu
-
-kaścid yatati siddhaye
-
-yatatām api siddhānāṁ
-
-kaścin māṁ vetti tattvataḥ
+> manuṣyāṇāṁ sahasreṣu
+> kaścid yatati siddhaye
+> yatatām api siddhānāṁ
+> kaścin māṁ vetti tattvataḥ
 
 "Out of many thousands among men, one may endeavor for perfection, and of those who have achieved perfection, hardly one knows Me in truth." (Bg. 7.3)
 

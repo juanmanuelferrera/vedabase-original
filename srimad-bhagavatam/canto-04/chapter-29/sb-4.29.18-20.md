@@ -30,11 +30,9 @@ The entanglement of the living entity in sense enjoyment is very nicely explaine
 
 janma karma ca me divyam
 
-evaṁ yo vetti tattvataḥ
-
-tyaktvā dehaṁ punar janma
-
-naiti mām eti so 'rjuna
+> evaṁ yo vetti tattvataḥ
+> tyaktvā dehaṁ punar janma
+> naiti mām eti so 'rjuna
 
 "One who knows the transcendental nature of My appearance and activities does not, upon leaving the body, take his birth again in this material world, but attains My eternal abode, O Arjuna." (Bg. 4.9)
 

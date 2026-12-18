@@ -18,13 +18,10 @@ The living entity has two kinds of body—the subtle body and the gross body. Ac
 
 Since modern scientists and philosophers are too materialistic, and since their knowledge is taken away by the illusory energy, they cannot explain how the gross body is changing. The materialistic philosopher Darwin has tried to study the changes of the gross body, but because he had no knowledge of either the subtle body or the soul, he could not clearly explain how the evolutionary process is going on. One may change the gross body, but he works in the subtle body. People cannot understand the activities of the subtle body, and consequently they are bewildered as to how the actions of one gross body affect another gross body. The activities of the subtle body are also guided by the Supersoul, as explained in Bhagavad-gītā:
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas am I to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 

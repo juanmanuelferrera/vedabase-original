@@ -18,19 +18,15 @@ The Vedānta-sūtra philosophy begins with this inquiry of life and the Bhāgava
 
 The revealed scriptures give direction directly to this end, but because the bewildered living entities are blinded by the glaring reflection in the darkness, they are unable to find out the truth of the revealed scriptures. For example, in the Bhagavad-gītā the whole direction is targetted toward the Personality of Godhead Lord Śrī Kṛṣṇa, but for want of a bona fide spiritual master in the line of Brahmājī or the direct hearer, Arjuna, there are different distortions of the revealed knowledge by many unauthorized persons who just want to satisfy their own whims. Undoubtedly the Bhagavad-gītā is accepted as one of the most brilliant stars in the horizon of the spiritual sky, yet the interpretations of the great book of knowledge have so grossly been distorted that every student of the Bhagavad-gītā is still in the same darkness of glaring material reflection, and such students are hardly enlightened by the Bhagavad-gītā. In the Gītā practically the same instruction is imparted as in the four prime verses of the Bhāgavatam, but due to wrong and fashionable interpretations by unauthorized persons, one cannot reach the ultimate conclusion. In the Bhagavad-gītā (Bg. 18.61) it is clearly said,
 
-īśvaraḥ sarva-bhūtānāṁ hṛd-deśe 'rjuna tiṣṭhati
-
-bhrāmayan sarva-bhūtāni yantrārūḍhāni māyayā
+> īśvaraḥ sarva-bhūtānāṁ hṛd-deśe 'rjuna tiṣṭhati
+> bhrāmayan sarva-bhūtāni yantrārūḍhāni māyayā
 
 The Lord is situated in the heart of all living beings (as Paramātmā), and He is controlling all of them in the material world under the agency of His external energy. Therefore it is clearly mentioned that the Lord is the supreme controller and that the living entities are controlled by the Lord. In The same Bhagavad-gītā (Bg. 18.65) the Lord directs as follows:
 
-manmanā bhava mad-bhakto
-
-madyājī māṁ namaskuru
-
-mām evaiṣyasi satyaṁ te
-
-pratijāne priyo 'si me
+> manmanā bhava mad-bhakto
+> madyājī māṁ namaskuru
+> mām evaiṣyasi satyaṁ te
+> pratijāne priyo 'si me
 
 It is clear in this verse of the Bhagavad-gītā that the direction of the Lord is that one should be Godminded, a devotee of the Lord, a worshiper of the Lord, and must offer all obeisances unto Lord Kṛṣṇa, and by so doing, the devotee will undoubtedly go back to Godhead, back to home.
 
@@ -44,21 +40,17 @@ māyayā 'pahṛta-jñānā āsuraṁ bhāvam āśritāḥ (Bg. 7.15)
 
 The so-called great leaders of human society, because they are ignorant of this great knowledge of bhakti-yoga and are always engaged in the ignoble acts of sense gratification, bewildered by the external energy of the Lord, are stubborn rebels against the supremacy of the Supreme Personality of Godhead, and they never agree to surrender unto Him because they are fools, miscreants and the lowest type of human beings. Such faithless nonbelievers may be highly educated in the material sense of the term, but factually they are the greatest fools of the world because by the influence of the external material nature all their so-called acquisition of knowledge has been made null and void. Therefore all advancement of knowledge in the present context of things is being misused in terms of the cats and dogs fighting with one another for sense gratification, and all acquisition of knowledge in science, philosophy, fine arts, nationality, economic development, religiousness and great activities are being spoiled by being used as dresses for dead men. There is no utility in the dresses used for covering a coffin of the dead body save getting a false applause from the ignorant public. The Śrīmad-Bhāgavatam therefore says again and again that without attainment of the status of bhakti-yoga, all activities of the human society are to be considered as absolute failures only. It is said:
 
-parābhavas tāvad abodha-jāto
-
-yāvan na jijñāsata ātma-tattvam
-
-yāvat kriyās tāvad idaṁ mano vai
+> parābhavas tāvad abodha-jāto
+> yāvan na jijñāsata ātma-tattvam
+> yāvat kriyās tāvad idaṁ mano vai
 
 karmātmakaṁ yena śarīra-bandhaḥ (Bhāg. 5.5.5)
 
 As long as one is blind to inquiring after self-realization, all material activities, however great they may be, are all different kinds of defeat because the aim of human life is not fulfilled by such unwanted and profitless activities. The function of the human body is to attain freedom from the material bondage, but as long as one is fully absorbed in material activities, his mind will be overwhelmed in the whirlpool of matter, and thus he will continue to be encaged in the material bodies life after life.
 
-evaṁ manaḥ karma-vaśaṁ prayuṅkte
-
-avidyayātmany upadhīyamāne
-
-prītir na yāvan mayi vāsudeve
+> evaṁ manaḥ karma-vaśaṁ prayuṅkte
+> avidyayātmany upadhīyamāne
+> prītir na yāvan mayi vāsudeve
 
 na mucyate deha-yogena tāvat (Bhāg. 5.5.6)
 
@@ -66,55 +58,45 @@ It is one's mind that generates different kinds of bodies for suffering differen
 
 Śrīla Jīva Gosvāmī Prabhupāda therefore comments on the words sarvatra sarvadā in the sense that the principles of bhakti-yoga, or devotional service to the Lord, are apt in all circumstances, i.e., it is recommended in all the revealed scriptures, it is performed by all authorities, it is important in all places, it is useful in all causes and effects, etc. As far as all the revealed scriptures are concerned, he quotes from the Skanda Purāṇa on the topics of Brahmā and Nārada as follows:
 
-saṁsāre 'smin mahā-ghore janma-mṛtyu-samākule
-
-pūjanaṁ vāsudevasya tārakaṁ vādibhiḥ smṛtam
+> saṁsāre 'smin mahā-ghore janma-mṛtyu-samākule
+> pūjanaṁ vāsudevasya tārakaṁ vādibhiḥ smṛtam
 
 In the material world, which is full of darkness and dangers, combined with birth and death and full with different anxieties, the only way to get out of the great entanglement is to accept loving transcendental devotional service of the Lord Vāsudeva. This is accepted by all classes of philosophers.
 
 Śrīla Jīva Gosvāmī also quotes another common passage which is found in three Purāṇas, namely the Padma Purāṇa, the Skanda Purāṇa and Linga Purāṇa. It runs as follows:
 
-āloḍya sarva-śāstrāni vicārya ca punaḥ punaḥ
-
-idam ekaṁ suniṣpannaṁ dhyeyo nārāyaṇaḥ sadā.
+> āloḍya sarva-śāstrāni vicārya ca punaḥ punaḥ
+> idam ekaṁ suniṣpannaṁ dhyeyo nārāyaṇaḥ sadā.
 
 "By scrutinizingly reviewing all the revealed scriptures and judging them again and again, it is now concluded that Lord Nārāyaṇa is the Supreme Absolute Truth, and thus He alone should be worshiped."
 
 The same truth is also indirectly described as follows:
 
-pāraṁ gato 'pi vedānāṁ sarva-śāstrārtha-vedyapi
-
-yo na sarvesvare bhaktas taṁ vidyāt puruṣādhamam.
+> pāraṁ gato 'pi vedānāṁ sarva-śāstrārtha-vedyapi
+> yo na sarvesvare bhaktas taṁ vidyāt puruṣādhamam.
 
 "Even though one may have gone to the other side of all the Vedas, and even though one is well versed in all the revealed scriptures, if one is not a devotee of the Supreme Lord, he must be considered to be the lowest of mankind." Similarly, it is also stated indirectly as follows:
 
-yasyāsti bhaktir bhagavaty akiñcanā
-
-sarvair guṇais tatra samāsate suraḥ
-
-harāv abhakteṣu kuto mahad-guṇa-
-
-mano-rathenāsato dhāvato yahi.
+> yasyāsti bhaktir bhagavaty akiñcanā
+> sarvair guṇais tatra samāsate suraḥ
+> harāv abhakteṣu kuto mahad-guṇa-
+> mano-rathenāsato dhāvato yahi.
 
 One who has unflinching devotion unto the Supreme Personality of Godhead must have all the good qualities of the demigods, and contrarily one who is not a devotee of the Lord must be hovering in the darkness of mental speculation and thus must be engaged in the material impermanence.
 
 It is also said in the Eleventh Canto of Śrīmad-Bhāgavatam:
 
-śabda-brahmaṇi niṣṇāto na niṣṇāyāt pare yadi
-
-śravas tasya śrama-phalo hy adhenum iva rakṣataḥ
+> śabda-brahmaṇi niṣṇāto na niṣṇāyāt pare yadi
+> śravas tasya śrama-phalo hy adhenum iva rakṣataḥ
 
 "One may be well versed in all the transcendental literature of the Vedas, but if he fails to be acquainted with the Supreme, then it must be concluded that all of his education is like the burden of the beast or as one's keeping a cow without milking capacity."
 
 Similarly, the liberty of discharging loving transcendental service to the Lord is invested in everyone, even the women, the śūdras, the forest tribes, or any other living beings who are born in sinful conditions.
 
-te vai vidanty atitaranti ca deva-māyāṁ
-
-strī-śūdra-hūṇa-śabarā api pāpa-jīvāḥ
-
-yady adbhuta-krama-parāyaṇa-śīlaśikṣās
-
-tiryag-janā api kimu śruta-dhāraṇā ye
+> te vai vidanty atitaranti ca deva-māyāṁ
+> strī-śūdra-hūṇa-śabarā api pāpa-jīvāḥ
+> yady adbhuta-krama-parāyaṇa-śīlaśikṣās
+> tiryag-janā api kimu śruta-dhāraṇā ye
 
 (Bhāg. 2.7.46)
 
@@ -122,29 +104,24 @@ The lowest of human beings can be elevated to the highest stage of devotional li
 
 Therefore devotional service of the Lord with perfect knowledge through the training of a bona fide spiritual master is advised for everyone, even if they happen not to be human beings. This is confirmed in the Garuḍa Purāṇa as follows:
 
-kīṭa-pakṣi-mṛgāṇāṁ ca harau sannyasta-karmaṇām
-
-ūrdhvam eva gatiṁ manye kiṁ punar jñānināṁ nṛṇām
+> kīṭa-pakṣi-mṛgāṇāṁ ca harau sannyasta-karmaṇām
+> ūrdhvam eva gatiṁ manye kiṁ punar jñānināṁ nṛṇām
 
 "Even the worms, birds and beasts are assured of elevation to the highest perfectional life if they are completely surrendered to the transcendental loving service of the Lord, so what to speak of those philosophers amongst the human beings?"
 
 Therefore there is no need to seek properly qualified candidates for discharging devotional service of the Lord. Let them be either well behaved or ill trained, let them be either learned or fools, let them be either grossly attached or in the renounced order of life, let them be liberated souls or desirous of salvation, let them be inexpert in the discharge of devotional service or expert in the same, all of them can be elevated to the supreme position by discharge of devotional service under the proper guidance. This is also confirmed in the Bhagavad-gītā as follows:
 
-api cet sudurācāro bhajate mām ananya-bhāk
-
-sādhur eva sa mantavyaḥ samyag vyavasito hi saḥ
-
-māṁ hi pārtha vyapāśritya ye 'pi syuḥ pāpa-yonayaḥ
-
-striyo vaiśyās tathā śūdrās te 'pi yānti parāṁ gatim
+> api cet sudurācāro bhajate mām ananya-bhāk
+> sādhur eva sa mantavyaḥ samyag vyavasito hi saḥ
+> māṁ hi pārtha vyapāśritya ye 'pi syuḥ pāpa-yonayaḥ
+> striyo vaiśyās tathā śūdrās te 'pi yānti parāṁ gatim
 
 (Bg. 9.30, 32)Even if a person is fully addicted to all sorts of sinful acts, if he happens to be engaged in the loving transcendental service of the Lord under proper guidance, he is to be considered the most perfect holy man without a doubt. And thus any person, whatsoever and whosoever he or she may be-even the fallen woman, the less intelligent laborer class or the dull mercantile type of men, or even men lower than all these—can attain the highest perfection of life by going back home, back to Godhead, provided he or she takes shelter of the lotus feet of the Lord in all earnestness. This sincere earnestness is the only qualification that can lead one to the highest perfectional stage of life, and unless and until such real earnestness is aroused, there is a difference between cleanliness or uncleanliness, learning or nonlearning in the material estimation. The fire is always fire, and thus if someone touches the fire, knowingly or unknowingly, the fire will act in its own way without any discrimination. The principle is: harir harati pāpāni duṣṭa-cittair api smṛtaḥ. The all-powerful Lord can purify the devotee of all sinful reactions, just as the sun can sterilize all sorts of infections by its powerful rays. "Attraction of material enjoyment cannot act upon a pure devotee of the Lord." There; are hundreds and thousands of aphorisms in the revealed scriptures. Ātmārāmaś ca munayaḥ. Even the self-realized souls are also attracted by the transcendental loving service of the Lord. Kecit kevalayā bhaktyā vāsudeva-parāyaṇā: "Simply by hearing and chanting, one becomes a great devotee of Lord Vāsudeva." Na calati bhagavat-padāravindāl lavanimiṣārdham api sa vaiṣṇavāgryaḥ: "A person who does not move from the lotus feet of the Lord even for a moment or a second is to be considered the greatest of all Vaiṣṇavas." Bhagavat-pārṣadatāṁ prāpte mat-sevayā pratītaṁ te: "The pure devotees are convinced of attaining the association of the Personality of Godhead, and thus they are always engaged in the transcendental loving service of the Lord." Therefore in all continents, in all planets, in all universes, there is currency of devotional service of the Lord, or bhakti-yoga, and that is the statement of the Śrīmad-Bhāgavatam and allied scriptures. Everywhere means in every part of the creation of the Lord. The Lord can be served by all the senses, or even simply by the mind. The South Indian brāhmaṇa who served the Lord simply on the strength of his mind also factually realized the Lord. Success is guaranteed for a devotee who fully engages any one of his senses in the mode of devotional service. The Lord can be served by any ingredient, even the most common commodities—a flower, a leaf, a fruit or a little water, which are available in any part of the universe and without any cost—and thus the Lord is served universally by the universal entities. He can be served simply by hearing, He can be served simply by chanting or reading about His activities, He can be served simply by adoring Him and accepting Him.
 
 In the Bhagavad-gītā it is stated that one can serve the Lord by offering the result of one's own work; it does not matter what one does. Generally men may say that whatever they are doing is inspired by God, but that is not all. One should actually work on behalf of God as a servant of God. The Lord says in the Bhagavad-gītā: (Bg. 9.27)
 
-yat karoṣi yad aśnāsi yaj juhoṣi dadāsi yat
-
-yat tapasyasi kaunteya tat kuruṣva mad-arpaṇam
+> yat karoṣi yad aśnāsi yaj juhoṣi dadāsi yat
+> yat tapasyasi kaunteya tat kuruṣva mad-arpaṇam
 
 Do whatever you like or whatever may be easier for you to do, eat whatever you may eat, sacrifice whatever you can sacrifice, give whatever you may give in charity, and do whatever you may undertake in penance, but everything must be done for Him only. If you do business or if you accept some employment, do so on behalf of the Lord. Whatever you may eat, you may offer the same to the Lord and be assured that He will return the food after eating it Himself. He is the complete whole, and therefore whatever He may eat as offered by the devotee is accepted because of the devotee's love, but again it is returned as prasādam for the devotee so that he can be happy by eating. In other words, be a servant of God and live peacefully in that consciousness, ultimately returning home, back to Godhead.
 
@@ -152,9 +129,8 @@ It is said, yasya smṛtyā ca nāmoktyā tapo-yajña-kriyādiṣu nūnaṁ samp
 
 Even during the annihilation of the material world, the process of bhakti-yoga can be applied. Kālena naṣṭā pralaye vāṇīyam: the Lord is worshiped in devastation because He protects the Vedas from being annihilated. He is worshiped in every millennium or yuga, as it is said,
 
-kṛte yad dhyāyato viṣṇuṁ tretāyāṁ yajato makhaiḥ
-
-dvāpare paricaryāyāṁ kalau taddhari-kīrtanāt
+> kṛte yad dhyāyato viṣṇuṁ tretāyāṁ yajato makhaiḥ
+> dvāpare paricaryāyāṁ kalau taddhari-kīrtanāt
 
 In the Viṣṇu Purāṇa it is written: "sa hānis tan mahacchidram sa mohaḥ sa ca vibhramaḥ yan-muhūrtaṁ kṣaṇaṁ vāpi vāsudevaṁ na cintayet." If even for a moment remembrance of Vāsudeva, the Supreme Personality of Godhead, is missed, that is the greatest loss, that is the greatest illusion, and that is the greatest anomaly. The Lord can be worshiped in all stages of life. For instance, even in the womb of their mothers Mahārāja Prahlāda and Mahārāja Parīkṣit worshiped the Lord; even in his very childhood, at the age of only five years, Dhruva Mahārāja worshiped the Lord; even in full youth, Mahārāja Ambarīṣa worshiped the Lord; and even at the last stage of his frustration and old age Mahārāja Dhṛtarāṣṭra worshiped the Lord. Ajamila worshiped the Lord even at the point of death, and the Lord was worshiped by Citraketu even in heaven and in hell. In the Narasiṁha Purāṇa it is said that as the hellish inhabitants began to chant the holy name of the Lord they began to be elevated from hell towards heaven. Durvāsā Muni has also supported this view: "mucyeta yan-nāmny udite nārako 'pi. "Simply by chanting the holy name of the Lord the inhabitants of hell became released from their hellish persecution. So the conclusion of Śrīmad-Bhāgavatam, as given by Śukadeva Gosvāmī to Mahārāja Parīkṣit, is: etad nirvidyā mānānām icchatam akuto-bhayam yoginānam api nirṇītam harer nāmānukīrtanam: "O King, it is finally decided that everyone, namely those in the renounced order of life, the mystics, and the enjoyers of fruitive work, should chant the holy name of the Lord fearlessly to achieve the desired success in their pursuits."
 

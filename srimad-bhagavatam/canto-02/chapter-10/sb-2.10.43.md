@@ -14,11 +14,9 @@
 
 This creation is very appropriately compared to the clouds. The clouds are created or situated in the sky, and when they are displaced they remain in the same sky without manifestation. Similarly, the whole creation is made by the Supreme Personality of God in His form of Brahmā, it is maintained by Him in the form of Viṣṇu, and it is destroyed by Him in the form of Rudra or Śiva, all in due course. This creation, maintenance and destruction are nicely explained in the Bhagavad-gītā as follows:
 
-bhūta-grāmaḥ sa evāyaṁ bhūtvā bhūtvā pralīyate
-
-rātryāgame 'vaśaḥ pārtha prabhavaty aharāgame
-
-paras tasmāt tu bhāvo 'nyo 'vyakto 'vyaktāt sanātanaḥ
+> bhūta-grāmaḥ sa evāyaṁ bhūtvā bhūtvā pralīyate
+> rātryāgame 'vaśaḥ pārtha prabhavaty aharāgame
+> paras tasmāt tu bhāvo 'nyo 'vyakto 'vyaktāt sanātanaḥ
 
 yaḥ sa sarveṣu bhūteṣu naśyatsu na vinaśyati (Bg. 8.19-20)
 

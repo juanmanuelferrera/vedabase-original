@@ -29,11 +29,9 @@ In order to find this source, however, we need some knowledge of what that happi
 
 
 
-ābrahma-bhuvanāl lokāḥ
-
-punar āvartino 'rjuna
-
-mām upetya tu kaunteya
+> ābrahma-bhuvanāl lokāḥ
+> punar āvartino 'rjuna
+> mām upetya tu kaunteya
 
 punar janma na vidyate
 
@@ -47,13 +45,10 @@ The ambition for happiness is natural and good, but the attempt to derive it fro
 
 
 
-idam adya mayā labdham
-
-imaṁ prāpsye manoratham
-
-idam astīdam api me
-
-bhaviṣyati punar dhanam
+> idam adya mayā labdham
+> imaṁ prāpsye manoratham
+> idam astīdam api me
+> bhaviṣyati punar dhanam
 
 
 
@@ -73,13 +68,10 @@ Those who are not engaged in the transcendental loving service of the Supreme Lo
 
 
 
-āśā-pāśa-śatair baddhāḥ
-
-kāma-krodha-parāyaṇāḥ
-
-īhante kāma-bhogārtham
-
-anyāyenārtha-sañcayān
+> āśā-pāśa-śatair baddhāḥ
+> kāma-krodha-parāyaṇāḥ
+> īhante kāma-bhogārtham
+> anyāyenārtha-sañcayān
 
 
 
@@ -139,13 +131,10 @@ As living entities, we are part and parcel of the Supreme Lord. Indeed, we actua
 
 
 
-mattaḥ parataraṁ nānyat
-
-kiñcid asti dhanañjaya
-
-mayi sarvam idaṁ protaṁ
-
-sūtre maṇi-gaṇā iva
+> mattaḥ parataraṁ nānyat
+> kiñcid asti dhanañjaya
+> mayi sarvam idaṁ protaṁ
+> sūtre maṇi-gaṇā iva
 
 
 
@@ -153,17 +142,11 @@ sūtre maṇi-gaṇā iva
 
 
 
-Again, Śrī Kṛṣṇa states:
-
-
-
-tribhir guṇamayair bhāvair
-
-ebhiḥ sarvam idaṁ jagat
-
-mohitaṁ nābhijānāti
-
-mām ebhyaḥ param avyayam
+> Again, Śrī Kṛṣṇa states:
+> tribhir guṇamayair bhāvair
+> ebhiḥ sarvam idaṁ jagat
+> mohitaṁ nābhijānāti
+> mām ebhyaḥ param avyayam
 
 
 
@@ -175,13 +158,10 @@ The individual souls, who are put into the miseries of the material world, are s
 
 
 
-tān ahaṁ dviṣataḥ krūrān
-
-saṁsāreṣu narādhamān
-
-kṣipāmy ajasram aśubhān
-
-āsurīṣv eva yoniṣu
+> tān ahaṁ dviṣataḥ krūrān
+> saṁsāreṣu narādhamān
+> kṣipāmy ajasram aśubhān
+> āsurīṣv eva yoniṣu
 
 
 
@@ -205,23 +185,14 @@ The Supreme Lord never creates the actions and reactions of an individual soul. 
 
 
 
-na kartṛtvaṁ na karmāṇi
-
-lokasya sṛjati prabhuḥ
-
-na karma-phala-saṁyogaṁ
-
-svabhāvas tu pravartate
-
-
-
-nādatte kasyacit pāpaṁ
-
-na caiva sukṛtaṁ vibhuḥ
-
-ajñānenāvṛtaṁ jñānaṁ
-
-tena muhyanti jantavaḥ
+> na kartṛtvaṁ na karmāṇi
+> lokasya sṛjati prabhuḥ
+> na karma-phala-saṁyogaṁ
+> svabhāvas tu pravartate
+> nādatte kasyacit pāpaṁ
+> na caiva sukṛtaṁ vibhuḥ
+> ajñānenāvṛtaṁ jñānaṁ
+> tena muhyanti jantavaḥ
 
 
 
@@ -237,13 +208,10 @@ Transcendental knowledge is only attainable by transcendental devotional service
 
 
 
-teṣāṁ satata-yuktānāṁ
-
-bhajatāṁ prīti-pūrvakam
-
-dadāmi buddhi-yogaṁ taṁ
-
-yena mam upayānti te
+> teṣāṁ satata-yuktānāṁ
+> bhajatāṁ prīti-pūrvakam
+> dadāmi buddhi-yogaṁ taṁ
+> yena mam upayānti te
 
 
 

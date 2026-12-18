@@ -13,19 +13,10 @@ Since we are Kṛṣṇa conscious, we take what Kṛṣṇa says to be the Abso
 
 
 
-yac-cakṣur eṣa savitā sakala-grahāṇāṁ
-
-
-
-rājā samasta-sura-mūrtir aśeṣa-tejāḥ
-
-
-
-yasyājñayā bhramati saṁbhṛta-kāla-cakro
-
-
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> yac-cakṣur eṣa savitā sakala-grahāṇāṁ
+> rājā samasta-sura-mūrtir aśeṣa-tejāḥ
+> yasyājñayā bhramati saṁbhṛta-kāla-cakro
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 
@@ -37,19 +28,10 @@ There is not only one sun in the universe, but there are millions and trillions 
 
 
 
-yasya prabhā prabhavato jagad-aṇḍa-koṭi-
-
-
-
-koṭiṣv aśeṣa-vasudhādi-vibhūti-bhinnam
-
-
-
-tad brahma niṣkalam anantam aśeṣa-bhūtaṁ
-
-
-
-govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
+> yasya prabhā prabhavato jagad-aṇḍa-koṭi-
+> koṭiṣv aśeṣa-vasudhādi-vibhūti-bhinnam
+> tad brahma niṣkalam anantam aśeṣa-bhūtaṁ
+> govindam ādi-puruṣaṁ tam ahaṁ bhajāmi
 
 
 
@@ -69,11 +51,8 @@ How one goes to the moon, how he comes back, etc., is a great story, and this is
 
 
 
-keha pāpe, keha puṇye kare viṣaya-bhoga
-
-
-
-bhakti-gandha nāhi, yāte yāya bhava-roga
+> keha pāpe, keha puṇye kare viṣaya-bhoga
+> bhakti-gandha nāhi, yāte yāya bhava-roga
 
 
 
@@ -89,19 +68,10 @@ The duration of life on the moon, according to Vedic information, is 10,000 year
 
 
 
-yānti deva-vratā devān
-
-
-
-pitṝn yānti pitṛ-vratāḥ
-
-
-
-bhūtāni yānti bhūtejyā
-
-
-
-yānti mad-yājino 'pi mām
+> yānti deva-vratā devān
+> pitṝn yānti pitṛ-vratāḥ
+> bhūtāni yānti bhūtejyā
+> yānti mad-yājino 'pi mām
 
 
 
@@ -121,19 +91,10 @@ Many people claim, "God is great," but this is a hackneyed phrase. One must know
 
 
 
-avajānanti māṁ mūḍhā
-
-
-
-mānuṣīṁ tanum āśritam
-
-
-
-paraṁ bhāvam ajānanto
-
-
-
-mama bhūta-maheśvaram
+> avajānanti māṁ mūḍhā
+> mānuṣīṁ tanum āśritam
+> paraṁ bhāvam ajānanto
+> mama bhūta-maheśvaram
 
 
 
@@ -201,35 +162,14 @@ There is a very common Bengali proverb that says that whatever one does for perf
 
 
 
-yad akṣaraṁ veda-vido vedanti
-
-
-
-viśanti yad yatayo vīta-rāgāḥ
-
-
-
-yad icchanto brahmacaryaṁ caranti
-
-
-
-tat te padaṁ saṅgraheṇa pravakṣye
-
-
-
-sarva-dvārāṇi saṁyamya
-
-
-
-mano hṛdi nirudhya ca
-
-
-
-mūrdhny ādhāyātmanaḥ prāṇam
-
-
-
-āsthito yoga-dhāraṇām
+> yad akṣaraṁ veda-vido vedanti
+> viśanti yad yatayo vīta-rāgāḥ
+> yad icchanto brahmacaryaṁ caranti
+> tat te padaṁ saṅgraheṇa pravakṣye
+> sarva-dvārāṇi saṁyamya
+> mano hṛdi nirudhya ca
+> mūrdhny ādhāyātmanaḥ prāṇam
+> āsthito yoga-dhāraṇām
 
 
 
@@ -237,19 +177,10 @@ mūrdhny ādhāyātmanaḥ prāṇam
 
 
 
-oṁ ity ekākṣaraṁ brahma
-
-
-
-vyāharan mām anusmaran
-
-
-
-yaḥ prayāti tyajan dehaṁ
-
-
-
-sa yāti paramāṁ gatim
+> oṁ ity ekākṣaraṁ brahma
+> vyāharan mām anusmaran
+> yaḥ prayāti tyajan dehaṁ
+> sa yāti paramāṁ gatim
 
 
 

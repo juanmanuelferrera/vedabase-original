@@ -14,13 +14,10 @@
 
 Especially for the householder-devotees, the path of Deity worship is strongly recommended. As far as possible, every householder, by the direction of the spiritual master, must install the Deity of Viṣṇu, forms like Rādhā-Kṛṣṇa, Lakṣmī-Nārāyaṇa or Sītā-Rāma especially, or any other form of the Lord, like Nṛsiṁha, Varāha, Gaura-Nitai, Matsya, Kūrma, śālagrāma-śilā and many other forms of Viṣṇu, like Trivikrama, Keśava, Acyuta, Vāsudeva, Nārāyaṇa, Dāmodara, etc., as they are recommended in the Vaiṣṇava Tantras or Purāṇas, and one's family should worship strictly following the directions and regulations of arcanā-vidhi. Any member of the family who is above twelve years of age should be initiated by a bona fide spiritual master, and all the members of the household should be engaged in the daily service of the Lord, beginning from morning (4 a.m.) till night (10 p.m.) by performing maṅgala-ārātrika, nirañjana, arcanā, pūjā, kīrtana, śṛṅgāra, bhoga-vaikāli, sandhyā-ārātrika, pāṭha, bhoga (at night), śayana-ārātrika, etc. Engagement in such worship of the Deity, under the direction of a bona fide spiritual master, will greatly help the householders to purify their very existence and make rapid progress in spiritual knowledge. Simple theoretical book knowledge is not sufficient for a neophyte devotee. Book knowledge is theoretical, whereas the arcanā process is practical. Spiritual knowledge must be developed by a combination of theoretical and practical knowledge, and that is the guaranteed way for attainment of spiritual perfection. The training of devotional service by a neophyte devotee completely depends on the expert spiritual master who knows how to lead his disciple to make gradual progress towards the path back home, back to Godhead. One should not become a pseudo-spiritual master as a matter of business to meet one's family expenditure, but one must be an expert spiritual master to deliver the disciple from the clutches of impending death. Śrīla Viśvanātha Cakravartī Ṭhākur has defined the bona fide qualities of a spiritual master, and one of the verses in that description reads:
 
-śrī-vigrahārādhana-nitya-nānā-
-
-śṛṅgāra-tan-mandira-mārjanādau
-
-yuktasya bhaktāṁś ca niyuñjato 'pi
-
-vande guroḥ śrī-caraṇāravindam
+> śrī-vigrahārādhana-nitya-nānā-
+> śṛṅgāra-tan-mandira-mārjanādau
+> yuktasya bhaktāṁś ca niyuñjato 'pi
+> vande guroḥ śrī-caraṇāravindam
 
 Śrī-vigraha is the arcā or suitable worshipable form of the Lord, and the disciple should be engaged in worshiping the Deity regularly by śṛṅgāra, by proper decoration and dressing, as also mandira-mārjanādau, the matter of cleansing the temple. The spiritual master teaches the neophyte devotee all these kindly and personally to help him gradually in the realization of the transcendental name, quality, form, etc., of the Lord.
 

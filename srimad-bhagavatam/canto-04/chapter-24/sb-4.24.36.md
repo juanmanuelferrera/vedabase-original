@@ -14,13 +14,10 @@
 
 Hṛṣīkeśendriyātmane. The mind is the director of the senses, and Lord Aniruddha is the director of the mind. In order to execute devotional service, one has to fix his mind on the lotus feet of Kṛṣṇa; therefore Lord Śiva prays to the controller of the mind, Lord Aniruddha, to be pleased and to help him engage his mind on the lotus feet of the Lord. It is stated in Bhagavad-gītā: man-manā bhava mad-bhakto mad-yājī māṁ namaskuru (Bg. 9.34). The mind has to be engaged in meditation on the lotus feet of the Lord in order to execute devotional service. It is also stated in Bhagavad-gītā,
 
-sarvasya cāhaṁ hṛdi sanniviṣṭo
-
-mattaḥ smṛtir jñānam apohanaṁ ca
-
-vedaiś ca sarvair aham eva vedyo
-
-vedānta-kṛd veda-vid eva cāham
+> sarvasya cāhaṁ hṛdi sanniviṣṭo
+> mattaḥ smṛtir jñānam apohanaṁ ca
+> vedaiś ca sarvair aham eva vedyo
+> vedānta-kṛd veda-vid eva cāham
 
 "I am seated in everyone's heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas am I to be known; indeed I am the compiler of Vedānta, and I am the knower of the Vedas." (Bg. 15.15)
 
